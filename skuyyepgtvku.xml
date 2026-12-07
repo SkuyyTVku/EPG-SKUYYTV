@@ -1,656 +1,656 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <tv generator-info-name="SKUYYTV-EPG">
   <channel id="antv.SKUYY">
-    <display-name>ANTV</display-name>
-    <display-name>ANTV</display-name>
+    <display-name>ANTV [SKUYY]</display-name>
+    <display-name>ANTV [SKUYY]</display-name>
   </channel>
   <channel id="balitv.SKUYY">
-    <display-name>Bali TVid</display-name>
-    <display-name>Bali TV</display-name>
+    <display-name>Bali TVid [SKUYY]</display-name>
+    <display-name>Bali TV [SKUYY]</display-name>
   </channel>
   <channel id="daaitv.SKUYY">
-    <display-name>DAAI TVid</display-name>
-    <display-name>DAAI TV</display-name>
+    <display-name>DAAI TVid [SKUYY]</display-name>
+    <display-name>DAAI TV [SKUYY]</display-name>
   </channel>
   <channel id="gtv.SKUYY">
-    <display-name>GTV</display-name>
-    <display-name>GTV</display-name>
+    <display-name>GTV [SKUYY]</display-name>
+    <display-name>GTV [SKUYY]</display-name>
   </channel>
   <channel id="indosiar.SKUYY">
-    <display-name>Indosiar</display-name>
-    <display-name>Indosiar</display-name>
+    <display-name>Indosiar [SKUYY]</display-name>
+    <display-name>Indosiar [SKUYY]</display-name>
   </channel>
   <channel id="inewstv.SKUYY">
-    <display-name>INEWS TV</display-name>
-    <display-name>Inews TV</display-name>
+    <display-name>INEWS TV [SKUYY]</display-name>
+    <display-name>Inews TV [SKUYY]</display-name>
   </channel>
   <channel id="jtv.SKUYY">
-    <display-name>JTVid</display-name>
-    <display-name>JTV</display-name>
+    <display-name>JTVid [SKUYY]</display-name>
+    <display-name>JTV [SKUYY]</display-name>
   </channel>
   <channel id="jaktv.SKUYY">
-    <display-name>JAKTV</display-name>
-    <display-name>JAKTV</display-name>
+    <display-name>JAKTV [SKUYY]</display-name>
+    <display-name>JAKTV [SKUYY]</display-name>
   </channel>
   <channel id="mnctv.SKUYY">
-    <display-name>MNCTV</display-name>
-    <display-name>MNCTV</display-name>
+    <display-name>MNCTV [SKUYY]</display-name>
+    <display-name>MNCTV [SKUYY]</display-name>
   </channel>
   <channel id="mdtv.SKUYY">
-    <display-name>MDTV</display-name>
-    <display-name>MDTV</display-name>
+    <display-name>MDTV [SKUYY]</display-name>
+    <display-name>MDTV [SKUYY]</display-name>
   </channel>
   <channel id="nusantaratv.SKUYY">
-    <display-name>Nusantara TVid</display-name>
-    <display-name>Nusantara TV</display-name>
+    <display-name>Nusantara TVid [SKUYY]</display-name>
+    <display-name>Nusantara TV [SKUYY]</display-name>
   </channel>
   <channel id="rcti.SKUYY">
-    <display-name>RCTI</display-name>
-    <display-name>RCTI</display-name>
+    <display-name>RCTI [SKUYY]</display-name>
+    <display-name>RCTI [SKUYY]</display-name>
   </channel>
   <channel id="sctv.SKUYY">
-    <display-name>SCTV</display-name>
-    <display-name>SCTV</display-name>
+    <display-name>SCTV [SKUYY]</display-name>
+    <display-name>SCTV [SKUYY]</display-name>
   </channel>
   <channel id="trans7.SKUYY">
-    <display-name>Trans 7</display-name>
-    <display-name>TRANS 7</display-name>
+    <display-name>Trans 7 [SKUYY]</display-name>
+    <display-name>TRANS 7 [SKUYY]</display-name>
   </channel>
   <channel id="transtv.SKUYY">
-    <display-name>Trans TV</display-name>
-    <display-name>TRANS TV</display-name>
+    <display-name>Trans TV [SKUYY]</display-name>
+    <display-name>TRANS TV [SKUYY]</display-name>
   </channel>
   <channel id="tvri.SKUYY">
-    <display-name>TVRI</display-name>
-    <display-name>TVRI Nasional</display-name>
+    <display-name>TVRI [SKUYY]</display-name>
+    <display-name>TVRI Nasional [SKUYY]</display-name>
   </channel>
   <channel id="vtv.SKUYY">
-    <display-name>VTVid</display-name>
-    <display-name>VTV</display-name>
+    <display-name>VTVid [SKUYY]</display-name>
+    <display-name>VTV [SKUYY]</display-name>
   </channel>
   <channel id="aljazeeraenglish.SKUYY">
-    <display-name>Al Jazeera English</display-name>
-    <display-name>Al Jazeera</display-name>
+    <display-name>Al Jazeera English [SKUYY]</display-name>
+    <display-name>Al Jazeera [SKUYY]</display-name>
   </channel>
   <channel id="btv.SKUYY">
-    <display-name>BTV</display-name>
-    <display-name>BTV</display-name>
+    <display-name>BTV [SKUYY]</display-name>
+    <display-name>BTV [SKUYY]</display-name>
   </channel>
   <channel id="bloomberg.SKUYY">
-    <display-name>Bloomberg</display-name>
-    <display-name>Bloomberg</display-name>
+    <display-name>Bloomberg [SKUYY]</display-name>
+    <display-name>Bloomberg [SKUYY]</display-name>
   </channel>
   <channel id="channelnewsasia.SKUYY">
-    <display-name>Channel News Asia</display-name>
-    <display-name>Channel News Asia</display-name>
+    <display-name>Channel News Asia [SKUYY]</display-name>
+    <display-name>Channel News Asia [SKUYY]</display-name>
   </channel>
   <channel id="cnbc.SKUYY">
-    <display-name>CNBC</display-name>
-    <display-name>CNBC Indonesia</display-name>
+    <display-name>CNBC [SKUYY]</display-name>
+    <display-name>CNBC Indonesia [SKUYY]</display-name>
   </channel>
   <channel id="cnn.SKUYY">
-    <display-name>CNNid</display-name>
-    <display-name>CNN Indonesia</display-name>
+    <display-name>CNNid [SKUYY]</display-name>
+    <display-name>CNN Indonesia [SKUYY]</display-name>
   </channel>
   <channel id="dw.SKUYY">
-    <display-name>DW</display-name>
-    <display-name>DW News</display-name>
+    <display-name>DW [SKUYY]</display-name>
+    <display-name>DW News [SKUYY]</display-name>
   </channel>
   <channel id="jawapostv.SKUYY">
-    <display-name>jawaposTV</display-name>
-    <display-name>Jawa Pos TV</display-name>
+    <display-name>jawaposTV [SKUYY]</display-name>
+    <display-name>Jawa Pos TV [SKUYY]</display-name>
   </channel>
   <channel id="kompastv.SKUYY">
-    <display-name>Kompas TV</display-name>
-    <display-name>Kompas TV</display-name>
+    <display-name>Kompas TV [SKUYY]</display-name>
+    <display-name>Kompas TV [SKUYY]</display-name>
   </channel>
   <channel id="metrotv.SKUYY">
-    <display-name>Metro TV</display-name>
-    <display-name>Metro TV</display-name>
+    <display-name>Metro TV [SKUYY]</display-name>
+    <display-name>Metro TV [SKUYY]</display-name>
   </channel>
   <channel id="nhkworld.SKUYY">
-    <display-name>NHK World</display-name>
-    <display-name>NHK World Japan</display-name>
+    <display-name>NHK World [SKUYY]</display-name>
+    <display-name>NHK World Japan [SKUYY]</display-name>
   </channel>
   <channel id="nhkworldpremium.SKUYY">
-    <display-name>NHK World Premium</display-name>
-    <display-name>NHK World Premium</display-name>
+    <display-name>NHK World Premium [SKUYY]</display-name>
+    <display-name>NHK World Premium [SKUYY]</display-name>
   </channel>
   <channel id="seatoday.SKUYY">
-    <display-name>SEA TODAY</display-name>
-    <display-name>SEA Today</display-name>
+    <display-name>SEA TODAY [SKUYY]</display-name>
+    <display-name>SEA Today [SKUYY]</display-name>
   </channel>
   <channel id="tvone.SKUYY">
-    <display-name>tvOne</display-name>
-    <display-name>TVOne</display-name>
+    <display-name>tvOne [SKUYY]</display-name>
+    <display-name>TVOne [SKUYY]</display-name>
   </channel>
   <channel id="alquranalkareem.SKUYY">
-    <display-name>Al Quran Al Kareem</display-name>
-    <display-name>Al Quran Al Kareem TV</display-name>
+    <display-name>Al Quran Al Kareem [SKUYY]</display-name>
+    <display-name>Al Quran Al Kareem TV [SKUYY]</display-name>
   </channel>
   <channel id="ajwatv.SKUYY">
-    <display-name>AJWA TVid</display-name>
-    <display-name>Ajwa TV</display-name>
+    <display-name>AJWA TVid [SKUYY]</display-name>
+    <display-name>Ajwa TV [SKUYY]</display-name>
   </channel>
   <channel id="tawaf.SKUYY">
-    <display-name>Tawaf TV</display-name>
-    <display-name>Tawaf TV</display-name>
+    <display-name>Tawaf TV [SKUYY]</display-name>
+    <display-name>Tawaf TV [SKUYY]</display-name>
   </channel>
   <channel id="animax.SKUYY">
-    <display-name>ANIMAX</display-name>
-    <display-name>Animax</display-name>
+    <display-name>ANIMAX [SKUYY]</display-name>
+    <display-name>Animax [SKUYY]</display-name>
   </channel>
   <channel id="aniplus.SKUYY">
-    <display-name>ANIPLUS HD</display-name>
-    <display-name>Aniplus</display-name>
+    <display-name>ANIPLUS HD [SKUYY]</display-name>
+    <display-name>Aniplus [SKUYY]</display-name>
   </channel>
   <channel id="cartoonnetwork.SKUYY">
-    <display-name>Cartoon Network</display-name>
-    <display-name>Cartoon Network (ENG)</display-name>
-    <display-name>Cartoon Network (IDN)</display-name>
+    <display-name>Cartoon Network [SKUYY]</display-name>
+    <display-name>Cartoon Network (ENG) [SKUYY]</display-name>
+    <display-name>Cartoon Network (IDN) [SKUYY]</display-name>
   </channel>
   <channel id="dreamworks.SKUYY">
-    <display-name>Dreamworks</display-name>
-    <display-name>Dreamworks (ENG)</display-name>
-    <display-name>Dreamworks (IDN)</display-name>
+    <display-name>Dreamworks [SKUYY]</display-name>
+    <display-name>Dreamworks (ENG) [SKUYY]</display-name>
+    <display-name>Dreamworks (IDN) [SKUYY]</display-name>
   </channel>
   <channel id="horee.SKUYY">
-    <display-name>Horeeid</display-name>
-    <display-name>Horee</display-name>
+    <display-name>Horeeid [SKUYY]</display-name>
+    <display-name>Horee [SKUYY]</display-name>
   </channel>
   <channel id="mentaritv.SKUYY">
-    <display-name>Mentari TVid</display-name>
-    <display-name>Mentari TV</display-name>
+    <display-name>Mentari TVid [SKUYY]</display-name>
+    <display-name>Mentari TV [SKUYY]</display-name>
   </channel>
   <channel id="moonbug.SKUYY">
-    <display-name>Moonbugid</display-name>
-    <display-name>Moonbug</display-name>
+    <display-name>Moonbugid [SKUYY]</display-name>
+    <display-name>Moonbug [SKUYY]</display-name>
   </channel>
   <channel id="nickelodeon.SKUYY">
-    <display-name>Nickelodeon</display-name>
-    <display-name>Nickelodeon (ENG)</display-name>
-    <display-name>Nickelodeon (IDN)</display-name>
+    <display-name>Nickelodeon [SKUYY]</display-name>
+    <display-name>Nickelodeon (ENG) [SKUYY]</display-name>
+    <display-name>Nickelodeon (IDN) [SKUYY]</display-name>
   </channel>
   <channel id="nickelodeonjr.SKUYY">
-    <display-name>Nickelodeon Jr</display-name>
-    <display-name>Nick Jr (ENG)</display-name>
-    <display-name>Nick Jr (IDN)</display-name>
+    <display-name>Nickelodeon Jr [SKUYY]</display-name>
+    <display-name>Nick Jr (ENG) [SKUYY]</display-name>
+    <display-name>Nick Jr (IDN) [SKUYY]</display-name>
   </channel>
   <channel id="animal.SKUYY">
-    <display-name>Animal Planet (HD)</display-name>
-    <display-name>Animal Planet</display-name>
+    <display-name>Animal Planet (HD) [SKUYY]</display-name>
+    <display-name>Animal Planet [SKUYY]</display-name>
   </channel>
   <channel id="asianfoodnetwork.SKUYY">
-    <display-name>Asian Food Network</display-name>
-    <display-name>Asian Food Network</display-name>
+    <display-name>Asian Food Network [SKUYY]</display-name>
+    <display-name>Asian Food Network [SKUYY]</display-name>
   </channel>
   <channel id="bbcearth.SKUYY">
-    <display-name>BBC Earth</display-name>
-    <display-name>BBC Earth</display-name>
+    <display-name>BBC Earth [SKUYY]</display-name>
+    <display-name>BBC Earth [SKUYY]</display-name>
   </channel>
   <channel id="discoveryasia.SKUYY">
-    <display-name>Discovery Asia</display-name>
-    <display-name>Discovery Asia</display-name>
+    <display-name>Discovery Asia [SKUYY]</display-name>
+    <display-name>Discovery Asia [SKUYY]</display-name>
   </channel>
   <channel id="discoverychannel.SKUYY">
-    <display-name>Discovery Channel (HD)</display-name>
-    <display-name>Discovery Channel</display-name>
+    <display-name>Discovery Channel (HD) [SKUYY]</display-name>
+    <display-name>Discovery Channel [SKUYY]</display-name>
   </channel>
   <channel id="hgtv.SKUYY">
-    <display-name>HGTV</display-name>
-    <display-name>HGTV</display-name>
+    <display-name>HGTV [SKUYY]</display-name>
+    <display-name>HGTV [SKUYY]</display-name>
   </channel>
   <channel id="history.SKUYY">
-    <display-name>History</display-name>
-    <display-name>History</display-name>
+    <display-name>History [SKUYY]</display-name>
+    <display-name>History [SKUYY]</display-name>
   </channel>
   <channel id="lovenature.SKUYY">
-    <display-name>Love Nature</display-name>
-    <display-name>Love Nature</display-name>
+    <display-name>Love Nature [SKUYY]</display-name>
+    <display-name>Love Nature [SKUYY]</display-name>
   </channel>
   <channel id="arirang.SKUYY">
-    <display-name>ARIRANG</display-name>
-    <display-name>Arirang</display-name>
+    <display-name>ARIRANG [SKUYY]</display-name>
+    <display-name>Arirang [SKUYY]</display-name>
   </channel>
   <channel id="axn.SKUYY">
-    <display-name>AXN</display-name>
-    <display-name>AXN</display-name>
+    <display-name>AXN [SKUYY]</display-name>
+    <display-name>AXN [SKUYY]</display-name>
   </channel>
   <channel id="crimeinvestigation.SKUYY">
-    <display-name>Crime Investigation</display-name>
-    <display-name>Crime Investigation</display-name>
+    <display-name>Crime Investigation [SKUYY]</display-name>
+    <display-name>Crime Investigation [SKUYY]</display-name>
   </channel>
   <channel id="fashion.SKUYY">
-    <display-name>Fashion</display-name>
-    <display-name>Fashion TV</display-name>
+    <display-name>Fashion [SKUYY]</display-name>
+    <display-name>Fashion TV [SKUYY]</display-name>
   </channel>
   <channel id="kbsworld.SKUYY">
-    <display-name>KBS World</display-name>
-    <display-name>KBS World</display-name>
+    <display-name>KBS World [SKUYY]</display-name>
+    <display-name>KBS World [SKUYY]</display-name>
   </channel>
   <channel id="lifetime.SKUYY">
-    <display-name>LIFETIME</display-name>
-    <display-name>Lifetime</display-name>
+    <display-name>LIFETIME [SKUYY]</display-name>
+    <display-name>Lifetime [SKUYY]</display-name>
   </channel>
   <channel id="rockaction.SKUYY">
-    <display-name>ROCK Action</display-name>
-    <display-name>Rock Action</display-name>
+    <display-name>ROCK Action [SKUYY]</display-name>
+    <display-name>Rock Action [SKUYY]</display-name>
   </channel>
   <channel id="rockentertainment.SKUYY">
-    <display-name>ROCK Entertainment</display-name>
-    <display-name>Rock Entertainment</display-name>
+    <display-name>ROCK Entertainment [SKUYY]</display-name>
+    <display-name>Rock Entertainment [SKUYY]</display-name>
   </channel>
   <channel id="one.SKUYY">
-    <display-name>ONE</display-name>
-    <display-name>Sony One</display-name>
+    <display-name>ONE [SKUYY]</display-name>
+    <display-name>Sony One [SKUYY]</display-name>
   </channel>
   <channel id="tlc.SKUYY">
-    <display-name>TLC</display-name>
-    <display-name>TLC</display-name>
+    <display-name>TLC [SKUYY]</display-name>
+    <display-name>TLC [SKUYY]</display-name>
   </channel>
   <channel id="tvn.SKUYY">
-    <display-name>tvN</display-name>
-    <display-name>tvN</display-name>
+    <display-name>tvN [SKUYY]</display-name>
+    <display-name>tvN [SKUYY]</display-name>
   </channel>
   <channel id="ccm.SKUYY">
-    <display-name>CCM</display-name>
-    <display-name>Celestial Classic Movies</display-name>
+    <display-name>CCM [SKUYY]</display-name>
+    <display-name>Celestial Classic Movies [SKUYY]</display-name>
   </channel>
   <channel id="celestialmovies.SKUYY">
-    <display-name>Celestial Movies</display-name>
-    <display-name>Celestial Movies</display-name>
+    <display-name>Celestial Movies [SKUYY]</display-name>
+    <display-name>Celestial Movies [SKUYY]</display-name>
   </channel>
   <channel id="cinemax.SKUYY">
-    <display-name>CINEMAX (HD)</display-name>
-    <display-name>Cinemax</display-name>
+    <display-name>CINEMAX (HD) [SKUYY]</display-name>
+    <display-name>Cinemax [SKUYY]</display-name>
   </channel>
   <channel id="citradrama.SKUYY">
-    <display-name>Citra Dramaid</display-name>
-    <display-name>Citra Drama</display-name>
+    <display-name>Citra Dramaid [SKUYY]</display-name>
+    <display-name>Citra Drama [SKUYY]</display-name>
   </channel>
   <channel id="galaxy.SKUYY">
-    <display-name>GALAXY</display-name>
-    <display-name>Galaxy</display-name>
+    <display-name>GALAXY [SKUYY]</display-name>
+    <display-name>Galaxy [SKUYY]</display-name>
   </channel>
   <channel id="galaxypremium.SKUYY">
-    <display-name>GALAXY Premium</display-name>
-    <display-name>Galaxy Premium</display-name>
+    <display-name>GALAXY Premium [SKUYY]</display-name>
+    <display-name>Galaxy Premium [SKUYY]</display-name>
   </channel>
   <channel id="hbo.SKUYY">
-    <display-name>HBO HD</display-name>
-    <display-name>HBO</display-name>
+    <display-name>HBO HD [SKUYY]</display-name>
+    <display-name>HBO [SKUYY]</display-name>
   </channel>
   <channel id="hbosignature.SKUYY">
-    <display-name>HBO Signature (HD)</display-name>
-    <display-name>HBO Signature</display-name>
+    <display-name>HBO Signature (HD) [SKUYY]</display-name>
+    <display-name>HBO Signature [SKUYY]</display-name>
   </channel>
   <channel id="hitsmovies.SKUYY">
-    <display-name>HITS MOVIES</display-name>
-    <display-name>HITS Movies</display-name>
+    <display-name>HITS MOVIES [SKUYY]</display-name>
+    <display-name>HITS Movies [SKUYY]</display-name>
   </channel>
   <channel id="hits.SKUYY">
-    <display-name>HITS</display-name>
-    <display-name>HITS</display-name>
+    <display-name>HITS [SKUYY]</display-name>
+    <display-name>HITS [SKUYY]</display-name>
   </channel>
   <channel id="hitsnow.SKUYY">
-    <display-name>HITS Nowid</display-name>
-    <display-name>Hits Now</display-name>
+    <display-name>HITS Nowid [SKUYY]</display-name>
+    <display-name>Hits Now [SKUYY]</display-name>
   </channel>
   <channel id="imc.SKUYY">
-    <display-name>IMC</display-name>
-    <display-name>IMC</display-name>
+    <display-name>IMC [SKUYY]</display-name>
+    <display-name>IMC [SKUYY]</display-name>
   </channel>
   <channel id="kplus.SKUYY">
-    <display-name>KPlus</display-name>
-    <display-name>K+</display-name>
+    <display-name>KPlus [SKUYY]</display-name>
+    <display-name>K+ [SKUYY]</display-name>
   </channel>
   <channel id="kix.SKUYY">
-    <display-name>KIX</display-name>
-    <display-name>KIX</display-name>
+    <display-name>KIX [SKUYY]</display-name>
+    <display-name>KIX [SKUYY]</display-name>
   </channel>
   <channel id="studiouniversal.SKUYY">
-    <display-name>Studio Universal</display-name>
-    <display-name>Studio Universal</display-name>
+    <display-name>Studio Universal [SKUYY]</display-name>
+    <display-name>Studio Universal [SKUYY]</display-name>
   </channel>
   <channel id="thrill.SKUYY">
-    <display-name>Thrill</display-name>
-    <display-name>Thrill</display-name>
+    <display-name>Thrill [SKUYY]</display-name>
+    <display-name>Thrill [SKUYY]</display-name>
   </channel>
   <channel id="tvnmovies.SKUYY">
-    <display-name>tvN Movies</display-name>
-    <display-name>TVN Movies</display-name>
+    <display-name>tvN Movies [SKUYY]</display-name>
+    <display-name>TVN Movies [SKUYY]</display-name>
   </channel>
   <channel lang="en" id="starmoviesselect.SKUYY">
-    <display-name>Star Movies Select</display-name>
-    <display-name>Star Movies Select HD</display-name>
+    <display-name>Star Movies Select [SKUYY]</display-name>
+    <display-name>Star Movies Select HD [SKUYY]</display-name>
   </channel>
   <channel id="warnertv.SKUYY">
-    <display-name>Warner TVid</display-name>
-    <display-name>Warner TV</display-name>
+    <display-name>Warner TVid [SKUYY]</display-name>
+    <display-name>Warner TV [SKUYY]</display-name>
   </channel>
   <channel id="zeebioskop.SKUYY">
-    <display-name>Zee Bioskop</display-name>
-    <display-name>ZEE Bioskop</display-name>
+    <display-name>Zee Bioskop [SKUYY]</display-name>
+    <display-name>ZEE Bioskop [SKUYY]</display-name>
   </channel>
   <channel id=".SKUYY">
-    <display-name>8TV</display-name>
-    <display-name>8TV</display-name>
+    <display-name>8TV [SKUYY]</display-name>
+    <display-name>8TV [SKUYY]</display-name>
   </channel>
   <channel id="astroaura.SKUYY">
-    <display-name>Astro Aura</display-name>
-    <display-name>Astro Aura</display-name>
+    <display-name>Astro Aura [SKUYY]</display-name>
+    <display-name>Astro Aura [SKUYY]</display-name>
   </channel>
   <channel id="astroawanimy.SKUYY">
-    <display-name>Astro Awanimy</display-name>
-    <display-name>Astro Awani</display-name>
+    <display-name>Astro Awanimy [SKUYY]</display-name>
+    <display-name>Astro Awani [SKUYY]</display-name>
   </channel>
   <channel id="astrooasis.SKUYY">
-    <display-name>Astro Oasis</display-name>
-    <display-name>Astro Oasis</display-name>
+    <display-name>Astro Oasis [SKUYY]</display-name>
+    <display-name>Astro Oasis [SKUYY]</display-name>
   </channel>
   <channel id="astroprima.SKUYY">
-    <display-name>Astro Prima</display-name>
-    <display-name>Astro Prima</display-name>
+    <display-name>Astro Prima [SKUYY]</display-name>
+    <display-name>Astro Prima [SKUYY]</display-name>
   </channel>
   <channel id="astrorania.SKUYY">
-    <display-name>Astro Rania</display-name>
-    <display-name>Astro Rania</display-name>
+    <display-name>Astro Rania [SKUYY]</display-name>
+    <display-name>Astro Rania [SKUYY]</display-name>
   </channel>
   <channel id="ntv7my.SKUYY">
-    <display-name>NTV7my</display-name>
-    <display-name>NTV7</display-name>
+    <display-name>NTV7my [SKUYY]</display-name>
+    <display-name>NTV7 [SKUYY]</display-name>
   </channel>
   <channel id="tv1.SKUYY">
-    <display-name>TV1</display-name>
-    <display-name>TV 1</display-name>
+    <display-name>TV1 [SKUYY]</display-name>
+    <display-name>TV 1 [SKUYY]</display-name>
   </channel>
   <channel id="tv2.SKUYY">
-    <display-name>TV2</display-name>
-    <display-name>TV 2</display-name>
+    <display-name>TV2 [SKUYY]</display-name>
+    <display-name>TV 2 [SKUYY]</display-name>
   </channel>
   <channel id="tv3.SKUYY">
-    <display-name>TV3</display-name>
-    <display-name>TV 3</display-name>
+    <display-name>TV3 [SKUYY]</display-name>
+    <display-name>TV 3 [SKUYY]</display-name>
   </channel>
   <channel id="tv9.SKUYY">
-    <display-name>TV9</display-name>
-    <display-name>TV9</display-name>
+    <display-name>TV9 [SKUYY]</display-name>
+    <display-name>TV9 [SKUYY]</display-name>
   </channel>
   <channel id="tvokey.SKUYY">
-    <display-name>TV Okey</display-name>
-    <display-name>TV Okey</display-name>
+    <display-name>TV Okey [SKUYY]</display-name>
+    <display-name>TV Okey [SKUYY]</display-name>
   </channel>
   <channel id="astroarena.SKUYY">
-    <display-name>Astro Arena</display-name>
-    <display-name>Astro Arena</display-name>
+    <display-name>Astro Arena [SKUYY]</display-name>
+    <display-name>Astro Arena [SKUYY]</display-name>
   </channel>
   <channel id="astroarena2.SKUYY">
-    <display-name>Astro Arena 2</display-name>
-    <display-name>Astro Arena 2</display-name>
+    <display-name>Astro Arena 2 [SKUYY]</display-name>
+    <display-name>Astro Arena 2 [SKUYY]</display-name>
   </channel>
   <channel id="arenabola.SKUYY">
-    <display-name>Arena Bola</display-name>
-    <display-name>Astro Arena Bola</display-name>
+    <display-name>Arena Bola [SKUYY]</display-name>
+    <display-name>Astro Arena Bola [SKUYY]</display-name>
   </channel>
   <channel id="arenabola2.SKUYY">
-    <display-name>Arena Bola 2</display-name>
-    <display-name>Astro Arena Bola 2</display-name>
+    <display-name>Arena Bola 2 [SKUYY]</display-name>
+    <display-name>Astro Arena Bola 2 [SKUYY]</display-name>
   </channel>
   <channel id="beinsports1id.SKUYY">
-    <display-name>beIN Sports 1</display-name>
-    <display-name>beIN Sports 1 ID</display-name>
+    <display-name>beIN Sports 1 [ID] [SKUYY]</display-name>
+    <display-name>beIN Sports 1 ID [ID] [SKUYY]</display-name>
   </channel>
   <channel id="beinsports2id.SKUYY">
-    <display-name>beIN Sports 2</display-name>
-    <display-name>beIN Sports 2 ID</display-name>
+    <display-name>beIN Sports 2 [ID] [SKUYY]</display-name>
+    <display-name>beIN Sports 2 ID [ID] [SKUYY]</display-name>
   </channel>
   <channel id="beinsports3id.SKUYY">
-    <display-name>beIN Sports 3</display-name>
-    <display-name>beIN Sports 3 ID</display-name>
+    <display-name>beIN Sports 3 [ID] [SKUYY]</display-name>
+    <display-name>beIN Sports 3 ID [ID] [SKUYY]</display-name>
   </channel>
   <channel id="beinsports4id.SKUYY">
-    <display-name>beIN SPORTS 4</display-name>
-    <display-name>beIN Sports 4 ID</display-name>
+    <display-name>beIN SPORTS 4 [ID] [SKUYY]</display-name>
+    <display-name>beIN Sports 4 ID [ID] [SKUYY]</display-name>
   </channel>
   <channel id="beinsports5id.SKUYY">
-    <display-name>beIN SPORTS 5</display-name>
-    <display-name>beIN Sports 5 ID</display-name>
+    <display-name>beIN SPORTS 5 [ID] [SKUYY]</display-name>
+    <display-name>beIN Sports 5 ID [ID] [SKUYY]</display-name>
   </channel>
   <channel id="beinsportsmy.SKUYY">
-    <display-name>beIN Sports</display-name>
-    <display-name>beIN Sports 1 MY</display-name>
+    <display-name>beIN Sports [MY] [SKUYY]</display-name>
+    <display-name>beIN Sports 1 MY [MY] [SKUYY]</display-name>
   </channel>
   <channel id="beinsports2my.SKUYY">
-    <display-name>beIN SPORTS 2</display-name>
-    <display-name>beIN Sports 2 MY</display-name>
+    <display-name>beIN SPORTS 2 [MY] [SKUYY]</display-name>
+    <display-name>beIN Sports 2 MY [MY] [SKUYY]</display-name>
   </channel>
   <channel id="beinsports3my.SKUYY">
-    <display-name>beIN SPORTS 3</display-name>
-    <display-name>beIN Sports 3 MY</display-name>
+    <display-name>beIN SPORTS 3 [MY] [SKUYY]</display-name>
+    <display-name>beIN Sports 3 MY [MY] [SKUYY]</display-name>
   </channel>
   <channel id="fightsports.SKUYY">
-    <display-name>Fight Sports</display-name>
-    <display-name>Fight Sport</display-name>
+    <display-name>Fight Sports [SKUYY]</display-name>
+    <display-name>Fight Sport [SKUYY]</display-name>
   </channel>
   <channel id="soccerchannel.SKUYY">
-    <display-name>Soccer Channel</display-name>
-    <display-name>Soccer Channel</display-name>
+    <display-name>Soccer Channel [SKUYY]</display-name>
+    <display-name>Soccer Channel [SKUYY]</display-name>
   </channel>
   <channel id="sportstars.SKUYY">
-    <display-name>Sportstars</display-name>
-    <display-name>Sportstars 1</display-name>
+    <display-name>Sportstars [SKUYY]</display-name>
+    <display-name>Sportstars 1 [SKUYY]</display-name>
   </channel>
   <channel id="sportstars2.SKUYY">
-    <display-name>Sportstars 2</display-name>
-    <display-name>Sportstars 2</display-name>
+    <display-name>Sportstars 2 [SKUYY]</display-name>
+    <display-name>Sportstars 2 [SKUYY]</display-name>
   </channel>
   <channel id="sportstars3.SKUYY">
-    <display-name>sportstars 3</display-name>
-    <display-name>Sportstars 3</display-name>
+    <display-name>sportstars 3 [SKUYY]</display-name>
+    <display-name>Sportstars 3 [SKUYY]</display-name>
   </channel>
   <channel id="sportstars4.SKUYY">
-    <display-name>Sportstars 4</display-name>
-    <display-name>Sportstars 4</display-name>
+    <display-name>Sportstars 4 [SKUYY]</display-name>
+    <display-name>Sportstars 4 [SKUYY]</display-name>
   </channel>
   <channel id="wsport.SKUYY">
-    <display-name>WSPORT</display-name>
-    <display-name>W-Sport</display-name>
+    <display-name>WSPORT [SKUYY]</display-name>
+    <display-name>W-Sport [SKUYY]</display-name>
   </channel>
   <channel id="astrobadminton.SKUYY">
-    <display-name>Astro Badminton</display-name>
-    <display-name>Astro Badminton</display-name>
+    <display-name>Astro Badminton [SKUYY]</display-name>
+    <display-name>Astro Badminton [SKUYY]</display-name>
   </channel>
   <channel id="astrocricket.SKUYY">
-    <display-name>Astro Cricket</display-name>
-    <display-name>Astro Cricket</display-name>
+    <display-name>Astro Cricket [SKUYY]</display-name>
+    <display-name>Astro Cricket [SKUYY]</display-name>
   </channel>
   <channel id="astrofootball.SKUYY">
-    <display-name>Astro Football</display-name>
-    <display-name>Astro FootBall</display-name>
+    <display-name>Astro Football [SKUYY]</display-name>
+    <display-name>Astro FootBall [SKUYY]</display-name>
   </channel>
   <channel id="astrograndstand.SKUYY">
-    <display-name>Astro Grandstand</display-name>
-    <display-name>Astro Grandstand</display-name>
+    <display-name>Astro Grandstand [SKUYY]</display-name>
+    <display-name>Astro Grandstand [SKUYY]</display-name>
   </channel>
   <channel id="astropremierleague.SKUYY">
-    <display-name>Astro Premier League</display-name>
-    <display-name>Astro PL</display-name>
+    <display-name>Astro Premier League [SKUYY]</display-name>
+    <display-name>Astro PL [SKUYY]</display-name>
   </channel>
   <channel id="astropremierleague2.SKUYY">
-    <display-name>Astro Premier League 2</display-name>
-    <display-name>Astro PL 2</display-name>
+    <display-name>Astro Premier League 2 [SKUYY]</display-name>
+    <display-name>Astro PL 2 [SKUYY]</display-name>
   </channel>
   <channel id="astropremierleague3.SKUYY">
-    <display-name>Astro Premier League 3</display-name>
-    <display-name>Astro PL 3</display-name>
+    <display-name>Astro Premier League 3 [SKUYY]</display-name>
+    <display-name>Astro PL 3 [SKUYY]</display-name>
   </channel>
   <channel id="astropremierleague4.SKUYY">
-    <display-name>Astro Premier League 4</display-name>
-    <display-name>Astro PL 4</display-name>
+    <display-name>Astro Premier League 4 [SKUYY]</display-name>
+    <display-name>Astro PL 4 [SKUYY]</display-name>
   </channel>
   <channel id="astrosportsplus.SKUYY">
-    <display-name>Astro Sports Plus</display-name>
-    <display-name>Astro Sport Plus</display-name>
+    <display-name>Astro Sports Plus [SKUYY]</display-name>
+    <display-name>Astro Sport Plus [SKUYY]</display-name>
   </channel>
   <channel id="liveevent1.SKUYY">
-    <display-name>#LIVE EVENT 1</display-name>
-    <display-name>ONLY LIVE EVENT 1</display-name>
+    <display-name>#LIVE EVENT 1 [SKUYY]</display-name>
+    <display-name>ONLY LIVE EVENT 1 [SKUYY]</display-name>
   </channel>
   <channel id="championsgolf2.SKUYY">
-    <display-name>Champions Golf 2id</display-name>
-    <display-name>CTV Golf 2</display-name>
+    <display-name>Champions Golf 2id [SKUYY]</display-name>
+    <display-name>CTV Golf 2 [SKUYY]</display-name>
   </channel>
   <channel id="premiersportsrugby.SKUYY">
-    <display-name>Premier Sports Rugby</display-name>
-    <display-name>Premier Sports Rugby</display-name>
+    <display-name>Premier Sports Rugby [SKUYY]</display-name>
+    <display-name>Premier Sports Rugby [SKUYY]</display-name>
   </channel>
   <channel id="spo.SKUYY">
-    <display-name>SPOTV</display-name>
-    <display-name>SPOTV 1 ID</display-name>
+    <display-name>SPOTV [SKUYY]</display-name>
+    <display-name>SPOTV 1 ID [SKUYY]</display-name>
   </channel>
   <channel id="spotv2.SKUYY">
-    <display-name>SPOTV 2</display-name>
-    <display-name>SPOTV 2 ID</display-name>
+    <display-name>SPOTV 2 [SKUYY]</display-name>
+    <display-name>SPOTV 2 ID [SKUYY]</display-name>
   </channel>
   <channel lang="en" id="billiard.SKUYY">
-    <display-name>Billiard TV</display-name>
-    <display-name>Billiard TV</display-name>
+    <display-name>Billiard TV [SKUYY]</display-name>
+    <display-name>Billiard TV [SKUYY]</display-name>
   </channel>
   <channel id="beinsport1fr.SKUYY">
-    <display-name>BEIN SPORT 1</display-name>
-    <display-name>BeIN Sports 1 FR</display-name>
+    <display-name>BEIN SPORT 1 [FR] [SKUYY]</display-name>
+    <display-name>BeIN Sports 1 FR [FR] [SKUYY]</display-name>
   </channel>
   <channel id="beinsport3fr.SKUYY">
-    <display-name>BeIN Sport 3</display-name>
-    <display-name>BeIN Sports 3 FR</display-name>
+    <display-name>BeIN Sport 3 [FR] [SKUYY]</display-name>
+    <display-name>BeIN Sports 3 FR [FR] [SKUYY]</display-name>
   </channel>
   <channel lang="pt" id="dazn1.SKUYY">
-    <display-name>DAZN 1</display-name>
-    <display-name>Dazn 1</display-name>
+    <display-name>DAZN 1 [SKUYY]</display-name>
+    <display-name>Dazn 1 [SKUYY]</display-name>
   </channel>
   <channel lang="pt" id="dazn2.SKUYY">
-    <display-name>DAZN 2</display-name>
-    <display-name>Dazn 2</display-name>
+    <display-name>DAZN 2 [SKUYY]</display-name>
+    <display-name>Dazn 2 [SKUYY]</display-name>
   </channel>
   <channel lang="pt" id="dazn3.SKUYY">
-    <display-name>DAZN 3</display-name>
-    <display-name>Dazn 4</display-name>
+    <display-name>DAZN 3 [SKUYY]</display-name>
+    <display-name>Dazn 4 [SKUYY]</display-name>
   </channel>
   <channel lang="pt" id="dazn4.SKUYY">
-    <display-name>DAZN 4</display-name>
-    <display-name>Dazn 4</display-name>
+    <display-name>DAZN 4 [SKUYY]</display-name>
+    <display-name>Dazn 4 [SKUYY]</display-name>
   </channel>
   <channel lang="pt" id="dazn5.SKUYY">
-    <display-name>DAZN 5</display-name>
-    <display-name>Dazn 5</display-name>
+    <display-name>DAZN 5 [SKUYY]</display-name>
+    <display-name>Dazn 5 [SKUYY]</display-name>
   </channel>
   <channel id="eurosport1.SKUYY">
-    <display-name>Eurosport 1</display-name>
-    <display-name>Eurosport 1</display-name>
+    <display-name>Eurosport 1 [SKUYY]</display-name>
+    <display-name>Eurosport 1 [SKUYY]</display-name>
   </channel>
   <channel id="eurosport2.SKUYY">
-    <display-name>EUROSPORT 2</display-name>
-    <display-name>Eurosport 2</display-name>
+    <display-name>EUROSPORT 2 [SKUYY]</display-name>
+    <display-name>Eurosport 2 [SKUYY]</display-name>
   </channel>
   <channel lang="en" id="golfchannel.SKUYY">
-    <display-name>Golf Channel</display-name>
-    <display-name>Golf Channel</display-name>
+    <display-name>Golf Channel [SKUYY]</display-name>
+    <display-name>Golf Channel [SKUYY]</display-name>
   </channel>
   <channel id="redbull.SKUYY">
-    <display-name>Red Bull TV</display-name>
-    <display-name>Redbull TV</display-name>
+    <display-name>Red Bull TV [SKUYY]</display-name>
+    <display-name>Redbull TV [SKUYY]</display-name>
   </channel>
   <channel lang="fr" id="rmcsport1.SKUYY">
-    <display-name>RMC Sport 1</display-name>
-    <display-name>RMC Sport 1</display-name>
+    <display-name>RMC Sport 1 [SKUYY]</display-name>
+    <display-name>RMC Sport 1 [SKUYY]</display-name>
   </channel>
   <channel id="rmcsport2.SKUYY">
-    <display-name>RMC Sport 2</display-name>
-    <display-name>RMC Sport 2</display-name>
+    <display-name>RMC Sport 2 [SKUYY]</display-name>
+    <display-name>RMC Sport 2 [SKUYY]</display-name>
   </channel>
   <channel id="rmcsport3.SKUYY">
-    <display-name>RMC Sport 3</display-name>
-    <display-name>RMC Sport 3</display-name>
+    <display-name>RMC Sport 3 [SKUYY]</display-name>
+    <display-name>RMC Sport 3 [SKUYY]</display-name>
   </channel>
   <channel id="skysportf1.SKUYY">
-    <display-name>SKY SPORT F1</display-name>
-    <display-name>Sky Sport : F1</display-name>
+    <display-name>SKY SPORT F1 [SKUYY]</display-name>
+    <display-name>Sky Sport : F1 [SKUYY]</display-name>
   </channel>
   <channel id="skysportfootball.SKUYY">
-    <display-name>SKY SPORT FOOTBALL</display-name>
-    <display-name>Sky Sport : Football</display-name>
+    <display-name>SKY SPORT FOOTBALL [SKUYY]</display-name>
+    <display-name>Sky Sport : Football [SKUYY]</display-name>
   </channel>
   <channel id="skysportspremiereleague.SKUYY">
-    <display-name>Sky Sports Premiere League</display-name>
-    <display-name>Sky Sport : Premier League</display-name>
+    <display-name>Sky Sports Premiere League [SKUYY]</display-name>
+    <display-name>Sky Sport : Premier League [SKUYY]</display-name>
   </channel>
   <channel lang="en" id="skysportsmainevent.SKUYY">
-    <display-name>Sky Sports Main Event</display-name>
-    <display-name>Sky Sport : Main Event</display-name>
+    <display-name>Sky Sports Main Event [SKUYY]</display-name>
+    <display-name>Sky Sport : Main Event [SKUYY]</display-name>
   </channel>
   <channel lang="pt" id="sporttv1.SKUYY">
-    <display-name>Sport TV1</display-name>
-    <display-name>Sport TV 1</display-name>
+    <display-name>Sport TV1 [SKUYY]</display-name>
+    <display-name>Sport TV 1 [SKUYY]</display-name>
   </channel>
   <channel lang="pt" id="sporttv2.SKUYY">
-    <display-name>Sport TV2</display-name>
-    <display-name>Sport TV 2</display-name>
+    <display-name>Sport TV2 [SKUYY]</display-name>
+    <display-name>Sport TV 2 [SKUYY]</display-name>
   </channel>
   <channel lang="pt" id="sporttv3.SKUYY">
-    <display-name>Sport TV3</display-name>
-    <display-name>Sport TV 3</display-name>
+    <display-name>Sport TV3 [SKUYY]</display-name>
+    <display-name>Sport TV 3 [SKUYY]</display-name>
   </channel>
   <channel lang="pt" id="sporttv4.SKUYY">
-    <display-name>Sport TV4</display-name>
-    <display-name>Sport TV 4</display-name>
+    <display-name>Sport TV4 [SKUYY]</display-name>
+    <display-name>Sport TV 4 [SKUYY]</display-name>
   </channel>
   <channel lang="pt" id="sporttv5.SKUYY">
-    <display-name>Sport TV5</display-name>
-    <display-name>Sport TV 5</display-name>
+    <display-name>Sport TV5 [SKUYY]</display-name>
+    <display-name>Sport TV 5 [SKUYY]</display-name>
   </channel>
   <channel id="thetennischannel.SKUYY">
-    <display-name>The Tennis Channel</display-name>
-    <display-name>T2 Tennis Channel</display-name>
+    <display-name>The Tennis Channel [SKUYY]</display-name>
+    <display-name>T2 Tennis Channel [SKUYY]</display-name>
   </channel>
   <channel lang="en" id="tennischannel.SKUYY">
-    <display-name>Tennis Channel</display-name>
-    <display-name>Tennis Channel</display-name>
+    <display-name>Tennis Channel [SKUYY]</display-name>
+    <display-name>Tennis Channel [SKUYY]</display-name>
   </channel>
   <channel lang="en" id="tntsports1.SKUYY">
-    <display-name>TNT Sports 1</display-name>
-    <display-name>TNT Sport 1</display-name>
+    <display-name>TNT Sports 1 [SKUYY]</display-name>
+    <display-name>TNT Sport 1 [SKUYY]</display-name>
   </channel>
   <channel lang="en" id="tntsports2.SKUYY">
-    <display-name>TNT Sports 2</display-name>
-    <display-name>TNT Sport 2</display-name>
+    <display-name>TNT Sports 2 [SKUYY]</display-name>
+    <display-name>TNT Sport 2 [SKUYY]</display-name>
   </channel>
   <channel lang="en" id="tntsports3.SKUYY">
-    <display-name>TNT Sports 3</display-name>
-    <display-name>TNT Sport 3</display-name>
+    <display-name>TNT Sports 3 [SKUYY]</display-name>
+    <display-name>TNT Sport 3 [SKUYY]</display-name>
   </channel>
   <channel lang="en" id="tntsports4.SKUYY">
-    <display-name>TNT Sports 4</display-name>
-    <display-name>TNT Sport 4</display-name>
+    <display-name>TNT Sports 4 [SKUYY]</display-name>
+    <display-name>TNT Sport 4 [SKUYY]</display-name>
   </channel>
   <channel lang="nl" id="ziggosport1.SKUYY">
-    <display-name>Ziggo Sport 1</display-name>
-    <display-name>Ziggo Sport 1</display-name>
+    <display-name>Ziggo Sport 1 [SKUYY]</display-name>
+    <display-name>Ziggo Sport 1 [SKUYY]</display-name>
   </channel>
   <channel lang="nl" id="ziggosport2.SKUYY">
-    <display-name>Ziggo Sport 2</display-name>
-    <display-name>Ziggo Sport 2</display-name>
+    <display-name>Ziggo Sport 2 [SKUYY]</display-name>
+    <display-name>Ziggo Sport 2 [SKUYY]</display-name>
   </channel>
   <channel lang="nl" id="ziggosport3.SKUYY">
-    <display-name>Ziggo Sport 3</display-name>
-    <display-name>Ziggo Sport 3</display-name>
+    <display-name>Ziggo Sport 3 [SKUYY]</display-name>
+    <display-name>Ziggo Sport 3 [SKUYY]</display-name>
   </channel>
   <channel lang="nl" id="ziggosport4.SKUYY">
-    <display-name>Ziggo Sport 4</display-name>
-    <display-name>Ziggo Sport 4</display-name>
+    <display-name>Ziggo Sport 4 [SKUYY]</display-name>
+    <display-name>Ziggo Sport 4 [SKUYY]</display-name>
   </channel>
   <channel lang="nl" id="ziggosport5.SKUYY">
-    <display-name>Ziggo Sport 5</display-name>
-    <display-name>Ziggo Sport 5</display-name>
+    <display-name>Ziggo Sport 5 [SKUYY]</display-name>
+    <display-name>Ziggo Sport 5 [SKUYY]</display-name>
   </channel>
   <programme start="20261206160000 +0000" stop="20261206173000 +0000" channel="antv.SKUYY">
     <title>Drunken Master (SKUYY TV)</title>
@@ -13102,9 +13102,6 @@
     <desc>Rachel Khoo brings us her favourite recipes from her culinary travels.</desc>
     <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000213X926874.jpg"/>
   </programme>
-  <programme start="20261206154500 +0000" stop="20261206164000 +0000" channel="bbcearth.SKUYY">
-    <title>7 Worlds, One Planet (SKUYY TV)</title>
-  </programme>
   <programme start="20261206164000 +0000" stop="20261206173000 +0000" channel="bbcearth.SKUYY">
     <title>South Korea With... (SKUYY TV)</title>
   </programme>
@@ -13715,10 +13712,6 @@
     <title>Reality Ranis of the Jungle (SKUYY TV)</title>
     <desc>As the series nears its climax, the queens gear up for the final race to camp. One queen secures a direct ticket to the Grand Finale with a standout performance.</desc>
     <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000382X893187.jpg"/>
-  </programme>
-  <programme start="20261206154500 +0000" stop="20261206164000 +0000" channel="discoverychannel.SKUYY">
-    <title>Ant Anstead: Born Mechanic (SKUYY TV)</title>
-    <desc>Ant heads to Scotland for a 1964 Mark 1 Cortina, but back at the workshop, he discovers an ominous knocking sound coming from the engine.</desc>
   </programme>
   <programme start="20261206164000 +0000" stop="20261206173500 +0000" channel="discoverychannel.SKUYY">
     <title>Ghost Adventures (SKUYY TV)</title>
@@ -15003,10 +14996,6 @@
     <title>Hoarding for the Holidays (SKUYY TV)</title>
     <desc>St. Nick's holiday obsession causes tension, a couple debates decor overload, and a collector reveals the truth behind her festive spending. S1 E2</desc>
     <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000227X1007672.jpg"/>
-  </programme>
-  <programme start="20261206154500 +0000" stop="20261206164000 +0000" channel="history.SKUYY">
-    <title>WW2 With Tom Hanks (SKUYY TV)</title>
-    <desc>No Description Info</desc>
   </programme>
   <programme start="20261206164000 +0000" stop="20261206173500 +0000" channel="history.SKUYY">
     <title>Pawn Stars (SKUYY TV)</title>
@@ -16604,9 +16593,6 @@
     <title>Undercover: On Tape, Ep 7 (SKUYY TV)</title>
     <desc>Undercover: On Tape, Ep 7.</desc>
   </programme>
-  <programme start="20261206162300 +0000" stop="20261206164100 +0000" channel="fashion.SKUYY">
-    <title>ID Collection. Elisabetta Franchi FW 21-22 (SKUYY TV)</title>
-  </programme>
   <programme start="20261206164100 +0000" stop="20261206164800 +0000" channel="fashion.SKUYY">
     <title>ID Journal. Ukrainian Fashion Week FW 20-21 (SKUYY TV)</title>
   </programme>
@@ -17741,6 +17727,9 @@
   <programme start="20261211072500 +0000" stop="20261211085500 +0000" channel="rockaction.SKUYY">
     <title>The Replacement Killers (SKUYY TV)</title>
   </programme>
+  <programme start="20261211085500 +0000" stop="20261211104000 +0000" channel="rockaction.SKUYY">
+    <title>Death Race (SKUYY TV)</title>
+  </programme>
   <programme start="20261206123000 +0000" stop="20261206173000 +0000" channel="rockentertainment.SKUYY">
     <title>Asian Academy Creative Awards (SKUYY TV)</title>
   </programme>
@@ -18582,11 +18571,6 @@
     <title>No Data (SKUYY TV)</title>
     <desc>https://iptv</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW"/>
-  </programme>
-  <programme start="20261206154800 +0000" stop="20261206164300 +0000" channel="tlc.SKUYY">
-    <title>Diana Chan's Malaysia (SKUYY TV)</title>
-    <desc>In this upbeat travel and cook series, MasterChef Australia winner, cookbook author, and foodie Diana Chan goes back to her roots in a trip across Malaysia.</desc>
-    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000372X1002830.jpg"/>
   </programme>
   <programme start="20261206164300 +0000" stop="20261206173800 +0000" channel="tlc.SKUYY">
     <title>Passage to Malaysia (SKUYY TV)</title>
@@ -20667,10 +20651,6 @@
   <programme start="20261209140000 +0000" stop="20261209144500 +0000" channel="hbo.SKUYY">
     <title>THE PITT S1 (SKUYY TV)</title>
     <desc>THE PITT S1.</desc>
-  </programme>
-  <programme start="20261206162900 +0000" stop="20261206164000 +0000" channel="hbo.SKUYY">
-    <title>SUMMER CAMP ISLAND S1 (SKUYY TV)</title>
-    <desc>Hedgehog and Max discover a tiny high school when they are accidentally shrunk by a science experiment.</desc>
   </programme>
   <programme start="20261206164000 +0000" stop="20261206165100 +0000" channel="hbo.SKUYY">
     <title>SUMMER CAMP ISLAND S1 (SKUYY TV)</title>
@@ -32003,6 +31983,11 @@
   <programme start="20261211100000 +0000" stop="20261211103000 +0000" channel="beinsports3my.SKUYY">
     <title>Episode Number 50 (SKUYY TV)</title>
     <desc>Showcasing highlights from past ONE Championship events and preview upcoming fights.</desc>
+    <category>Sports</category>
+  </programme>
+  <programme start="20261211103000 +0000" stop="20261211104000 +0000" channel="beinsports3my.SKUYY">
+    <title>Top 20 Andy Cole Goals (SKUYY TV)</title>
+    <desc>Catch our collection of Manchester United Top 20 Goals.</desc>
     <category>Sports</category>
   </programme>
   <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="fightsports.SKUYY">
