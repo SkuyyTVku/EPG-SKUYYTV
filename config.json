@@ -3,14 +3,6 @@
     {
       "url": "https://opop.pro/mrb9pc1jcdSKn",
       "name": "SKUYYTV_v1"
-    },
-    {
-      "url": "https://xtream-masters.com/epg/ID1.xml.gz",
-      "name": "XTREAM_ID1"
-    },
-    {
-      "url": "https://xtream-masters.com/epg/india_tataplay.xml.gz",
-      "name": "XTREAM_INDIA_TATAPLAY"
     }
   ],
   "output": "./skuyyepgtvku.xml"
