@@ -48,9 +48,7 @@ def parse_skuyy_id(original_id):
 
     # 3. Khusus beIN Sports: ekstrak tag region id, my, fr, au agar tidak tertimpa
     if "beinsport" in clean:
-        # Hapus domain generik di ujung jika ada (.com, .net)
         clean = re.sub(r'\.(com|net)$', '', clean)
-        # Rapikan duplikasi region (Contoh: '.id.id' -> '.id')
         clean = re.sub(r'([\._-](id|ind|my|mys|fr|fra|au|aus))\1+$', r'\1', clean)
 
         region_tag = ""
@@ -103,7 +101,7 @@ def fetch_xml_content(url):
     return content
 
 # ==========================================================
-# 3. PROSES DATA EPG (TUNGGAL .SKUYY)
+# 3. PROSES DATA EPG (TUNGGAL .SKUYY + DISPLAY NAME [SKUYY])
 # ==========================================================
 for source in config.get("sources", []):
     try:
@@ -139,13 +137,22 @@ for source in config.get("sources", []):
                 if skuyy_id and skuyy_id not in processed_channels:
                     elem.set("id", skuyy_id)
 
-                    # Tambahkan tag [ID]/[MY]/[FR]/[AU] pada display-name khusus beIN Sports
-                    if region_tag:
-                        for disp in elem.findall("display-name"):
+                    # Rapikan display-name dan tambahkan tag [SKUYY] (serta [ID]/[MY]/[FR]/[AU] untuk beIN)
+                    disp_list = elem.findall("display-name")
+                    if not disp_list:
+                        new_disp = ET.SubElement(elem, "display-name")
+                        base_name = skuyy_id.replace(".SKUYY", "").upper()
+                        new_disp.text = f"{base_name} [{region_tag}] [SKUYY]" if region_tag else f"{base_name} [SKUYY]"
+                    else:
+                        for disp in disp_list:
                             if disp.text:
                                 d_text = disp.text.strip()
-                                if not re.search(rf'(\[|\(){region_tag}(\]|\))$', d_text, re.IGNORECASE):
-                                    disp.text = f"{d_text} [{region_tag}]"
+                                d_text = re.sub(r'[\._-](id|ind|my|mys|sg|in|uk|us|fr|fra|nl|au|aus)$', '', d_text, flags=re.IGNORECASE)
+                                d_text = re.sub(r'\s*\[(ID|MY|FR|AU|SKUYY)\]', '', d_text, flags=re.IGNORECASE).strip()
+                                if region_tag:
+                                    disp.text = f"{d_text} [{region_tag}] [SKUYY]"
+                                else:
+                                    disp.text = f"{d_text} [SKUYY]"
 
                     root.append(elem)
                     processed_channels.add(skuyy_id)
