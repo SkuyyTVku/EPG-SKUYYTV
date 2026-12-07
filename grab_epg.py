@@ -4,7 +4,6 @@ import json
 import re
 import gzip
 import shutil
-import copy
 
 # ==========================================================
 # 1. LOAD CONFIGURATION
@@ -27,19 +26,19 @@ HEADERS = {
 }
 
 # ==========================================================
-# 2. LOGIKA PERBAIKAN & PEMBERSIHAN ID
+# 2. LOGIKA PERBAIKAN & KONVERSI BERSIH KE .SKUYY
 # ==========================================================
 def fix_default_id(original_id):
     if not original_id:
         return ""
     clean = original_id.strip()
 
-    # 1. Hapus angka acak di awal ID
+    # 1. Hapus angka acak di awal ID (Contoh: '28rtv.id' -> 'rtv.id')
     clean = re.sub(r'^\d+(?=[a-zA-Z])', '', clean)
 
     # 2. Rapikan format .(HD). atau .(SD).
     if "(HD)" in clean or "(SD)" in clean:
-        match_domain = re.search(r'\.[a-z0-9]{2,4}$', clean, re.IGNORECASE)
+        match_domain = re.search(r'\.[a-z0-9]{2,6}$', clean, re.IGNORECASE)
         domain = match_domain.group(0) if match_domain else ""
         base_name = clean[:-len(domain)] if domain else clean
         base_name = base_name.replace(".", "")
@@ -51,18 +50,28 @@ def fix_default_id(original_id):
     clean = re.sub(r'id(\.id)$', r'\1', clean, flags=re.IGNORECASE)
     clean = re.sub(r'my(\.my)$', r'\1', clean, flags=re.IGNORECASE)
     clean = re.sub(r'sg(\.sg)$', r'\1', clean, flags=re.IGNORECASE)
+    clean = re.sub(r'in(\.in)$', r'\1', clean, flags=re.IGNORECASE)
 
     return clean
 
 def clean_to_skuyy(fixed_id):
+    """
+    Mengonversi semua ID channel menjadi format bersih .SKUYY
+    tanpa sisa akhiran negara/domain (.id, .sg, .my, .ind, .in, .uk, .us, .fr, .nl, dll)
+    """
     if not fixed_id:
         return ""
     clean = fixed_id.lower().strip()
-    clean = clean.replace(".(hd)", "").replace("(hd)", "").replace(".(sd)", "").replace("(sd)", "")
 
+    # Hapus tag kualitas dalam kurung
+    for tag in [".(hd)", "(hd)", ".(sd)", "(sd)", ".(fhd)", "(fhd)", ".(uhd)", "(uhd)"]:
+        clean = clean.replace(tag, "")
+
+    # KHUSUS: beIN Sports (Gabung Region ID/MY/FR agar tidak bentrok)
     if "beinsport" in clean:
         clean = clean.replace(".id", "id").replace(".my", "my").replace(".fr", "fr")
 
+    # WHITELIST: Channel yang tidak boleh dipotong akhiran 'tv'
     special_channels = [
         "sctv", "trans7", "transtv", "atv", "antv", "tvone",
         "daaitv", "gtv", "jtv", "jaktv", "mdtv", "mnctv",
@@ -72,34 +81,37 @@ def clean_to_skuyy(fixed_id):
     ]
     is_special = any(sp in clean for sp in special_channels)
 
+    # Hapus akhiran negara/domain/kualitas dengan pemisah titik, underscore, atau strip
+    # (Contoh: .id, .sg, .my, .ind, .india, .in, .uk, .us, .fr, .nl, _in, -uk, .hd, .4k)
     for _ in range(3):
-        clean = re.sub(r'\.[a-z0-9]{2,4}$', '', clean)
+        clean = re.sub(r'[\._-]([a-z]{2,6}|4k)$', '', clean)
 
+    # Hapus akhiran id/tv yang menempel jika bukan whitelist
     if not is_special and "beinsport" not in clean:
         clean = re.sub(r'(id|tv)$', '', clean)
 
-    clean = re.sub(r'[^a-z0-9]+$', '', clean)
+    # Hapus titik atau karakter non-alfanumerik di dalam nama agar seragam
+    clean = re.sub(r'[^a-z0-9_]+', '', clean)
+    clean = clean.strip('_')
     return f"{clean}.SKUYY"
 
 def fetch_xml_content(url):
     r = requests.get(url, headers=HEADERS, timeout=90)
     r.raise_for_status()
     content = r.content
-    # Deteksi otomatis jika file berbentuk GZIP (.xml.gz)
     if content[:2] == b'\x1f\x8b':
         content = gzip.decompress(content)
     return content
 
 # ==========================================================
-# 3. PROSES DATA EPG
+# 3. PROSES DATA EPG (MURNI .SKUYY SAJA)
 # ==========================================================
 for source in config.get("sources", []):
     try:
         src_name = source.get("name", "Unknown")
         src_url = source.get("url", "")
-        channel_filter = source.get("channels")  # None jika ambil semua, dict jika difilter
+        channel_filter = source.get("channels")
 
-        # Buat lookup lowercase agar pencocokan ID tidak sensitif huruf besar/kecil
         filter_map = None
         if isinstance(channel_filter, dict) and len(channel_filter) > 0:
             filter_map = {k.strip().lower(): v.strip() for k, v in channel_filter.items()}
@@ -118,8 +130,6 @@ for source in config.get("sources", []):
                     continue
 
                 raw_id_lower = raw_id.strip().lower()
-
-                # Lewati jika source memakai filter dan ID tidak ada di daftar
                 if filter_map is not None and raw_id_lower not in filter_map:
                     continue
 
@@ -127,18 +137,9 @@ for source in config.get("sources", []):
                 custom_target = filter_map.get(raw_id_lower, "") if filter_map else ""
                 skuyy_id = custom_target if custom_target else clean_to_skuyy(default_id)
 
-                # 1. Simpan Versi Default (hanya jika tidak pakai custom rename khusus, atau tetap simpan keduanya)
-                if default_id not in processed_channels:
-                    new_chan_def = copy.deepcopy(elem)
-                    new_chan_def.set("id", default_id)
-                    root.append(new_chan_def)
-                    processed_channels.add(default_id)
-
-                # 2. Simpan Versi .SKUYY / Custom ID
                 if skuyy_id not in processed_channels:
-                    new_chan_skuyy = copy.deepcopy(elem)
-                    new_chan_skuyy.set("id", skuyy_id)
-                    root.append(new_chan_skuyy)
+                    elem.set("id", skuyy_id)
+                    root.append(elem)
                     processed_channels.add(skuyy_id)
 
             # --- PROSES TAG PROGRAMME ---
@@ -149,8 +150,6 @@ for source in config.get("sources", []):
                     continue
 
                 raw_chan_lower = raw_channel.strip().lower()
-
-                # Lewati jika source memakai filter dan channel tidak ada di daftar
                 if filter_map is not None and raw_chan_lower not in filter_map:
                     continue
 
@@ -184,20 +183,10 @@ for source in config.get("sources", []):
 
                 prog_title = elem.find("title").text if elem.find("title") is not None else ""
 
-                # 1. Simpan Program untuk ID Default
-                default_prog_key = f"{default_channel}_{start_time}_{prog_title}"
-                if default_prog_key not in processed_programmes:
-                    new_prog_def = copy.deepcopy(elem)
-                    new_prog_def.set("channel", default_channel)
-                    root.append(new_prog_def)
-                    processed_programmes.add(default_prog_key)
-
-                # 2. Simpan Program untuk ID .SKUYY / Custom ID
                 skuyy_prog_key = f"{skuyy_channel}_{start_time}_{prog_title}"
                 if skuyy_prog_key not in processed_programmes:
-                    new_prog_skuyy = copy.deepcopy(elem)
-                    new_prog_skuyy.set("channel", skuyy_channel)
-                    root.append(new_prog_skuyy)
+                    elem.set("channel", skuyy_channel)
+                    root.append(elem)
                     processed_programmes.add(skuyy_prog_key)
 
     except Exception as e:
@@ -214,5 +203,5 @@ with open(output_file, "rb") as f_in, gzip.open(f"{output_file}.gz", "wb") as f_
     shutil.copyfileobj(f_in, f_out)
 
 print("✅ BERHASIL SINKRON UNTUK SKUYY TV!")
-print(f"[*] Total ID Terproses (Rapi & SKUYY): {len(processed_channels)}")
+print(f"[*] Total Channel (.SKUYY): {len(processed_channels)}")
 print(f"[*] Total Jadwal Acara Terproses: {len(processed_programmes)}")
