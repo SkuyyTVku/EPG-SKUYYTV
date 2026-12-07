@@ -26,52 +26,30 @@ HEADERS = {
 }
 
 # ==========================================================
-# 2. LOGIKA PERBAIKAN & KONVERSI BERSIH KE .SKUYY
+# 2. KONVERSI BERSIH KE AKHIRAN .SKUYY SAJA
 # ==========================================================
-def fix_default_id(original_id):
+def clean_to_skuyy(original_id):
+    """
+    Membersihkan angka acak, tag kualitas, dan semua akhiran negara/domain
+    (.id, .my, .sg, .ind, .in, .uk, .us, .fr, .nl, dll) menjadi format tunggal .SKUYY
+    """
     if not original_id:
         return ""
-    clean = original_id.strip()
+
+    clean = original_id.lower().strip()
 
     # 1. Hapus angka acak di awal ID (Contoh: '28rtv.id' -> 'rtv.id')
-    clean = re.sub(r'^\d+(?=[a-zA-Z])', '', clean)
+    clean = re.sub(r'^\d+(?=[a-z])', '', clean)
 
-    # 2. Rapikan format .(HD). atau .(SD).
-    if "(HD)" in clean or "(SD)" in clean:
-        match_domain = re.search(r'\.[a-z0-9]{2,6}$', clean, re.IGNORECASE)
-        domain = match_domain.group(0) if match_domain else ""
-        base_name = clean[:-len(domain)] if domain else clean
-        base_name = base_name.replace(".", "")
-        base_name = re.sub(r'\(HD\)', '.(HD)', base_name)
-        base_name = re.sub(r'\(SD\)', '.(SD)', base_name)
-        clean = f"{base_name}{domain}"
-
-    # 3. Fix duplikasi kata domain
-    clean = re.sub(r'id(\.id)$', r'\1', clean, flags=re.IGNORECASE)
-    clean = re.sub(r'my(\.my)$', r'\1', clean, flags=re.IGNORECASE)
-    clean = re.sub(r'sg(\.sg)$', r'\1', clean, flags=re.IGNORECASE)
-    clean = re.sub(r'in(\.in)$', r'\1', clean, flags=re.IGNORECASE)
-
-    return clean
-
-def clean_to_skuyy(fixed_id):
-    """
-    Mengonversi semua ID channel menjadi format bersih .SKUYY
-    tanpa sisa akhiran negara/domain (.id, .sg, .my, .ind, .in, .uk, .us, .fr, .nl, dll)
-    """
-    if not fixed_id:
-        return ""
-    clean = fixed_id.lower().strip()
-
-    # Hapus tag kualitas dalam kurung
+    # 2. Hapus tag kualitas dalam kurung
     for tag in [".(hd)", "(hd)", ".(sd)", "(sd)", ".(fhd)", "(fhd)", ".(uhd)", "(uhd)"]:
         clean = clean.replace(tag, "")
 
-    # KHUSUS: beIN Sports (Gabung Region ID/MY/FR agar tidak bentrok)
+    # 3. Khusus beIN Sports: gabung kode region agar jadwal ID/MY/FR tidak tertimpa
     if "beinsport" in clean:
         clean = clean.replace(".id", "id").replace(".my", "my").replace(".fr", "fr")
 
-    # WHITELIST: Channel yang tidak boleh dipotong akhiran 'tv'
+    # 4. Whitelist channel yang memang memiliki akhiran 'tv' pada nama aslinya
     special_channels = [
         "sctv", "trans7", "transtv", "atv", "antv", "tvone",
         "daaitv", "gtv", "jtv", "jaktv", "mdtv", "mnctv",
@@ -81,18 +59,19 @@ def clean_to_skuyy(fixed_id):
     ]
     is_special = any(sp in clean for sp in special_channels)
 
-    # Hapus akhiran negara/domain/kualitas dengan pemisah titik, underscore, atau strip
-    # (Contoh: .id, .sg, .my, .ind, .india, .in, .uk, .us, .fr, .nl, _in, -uk, .hd, .4k)
+    # 5. Hapus semua akhiran negara/domain/kualitas (.id, .my, .sg, .ind, .india, .in, .uk, .us, .fr, .nl, .com, _in, -uk, .4k, dll)
     for _ in range(3):
         clean = re.sub(r'[\._-]([a-z]{2,6}|4k)$', '', clean)
 
-    # Hapus akhiran id/tv yang menempel jika bukan whitelist
+    # 6. Fix duplikasi kata 'id' atau 'tv' di ujung nama channel non-whitelist (Contoh: 'warnertvid' -> 'warnertv', 'hboid' -> 'hbo')
     if not is_special and "beinsport" not in clean:
         clean = re.sub(r'(id|tv)$', '', clean)
+    else:
+        clean = re.sub(r'tvid$', 'tv', clean)
 
-    # Hapus titik atau karakter non-alfanumerik di dalam nama agar seragam
-    clean = re.sub(r'[^a-z0-9_]+', '', clean)
-    clean = clean.strip('_')
+    # 7. Bersihkan karakter non-alfanumerik & titik di tengah nama
+    clean = re.sub(r'[^a-z0-9_]+', '', clean).strip('_')
+
     return f"{clean}.SKUYY"
 
 def fetch_xml_content(url):
@@ -104,7 +83,7 @@ def fetch_xml_content(url):
     return content
 
 # ==========================================================
-# 3. PROSES DATA EPG (MURNI .SKUYY SAJA)
+# 3. PROSES DATA EPG (TUNGGAL .SKUYY, TANPA DUPLIKAT)
 # ==========================================================
 for source in config.get("sources", []):
     try:
@@ -133,11 +112,10 @@ for source in config.get("sources", []):
                 if filter_map is not None and raw_id_lower not in filter_map:
                     continue
 
-                default_id = fix_default_id(raw_id)
                 custom_target = filter_map.get(raw_id_lower, "") if filter_map else ""
-                skuyy_id = custom_target if custom_target else clean_to_skuyy(default_id)
+                skuyy_id = custom_target if custom_target else clean_to_skuyy(raw_id)
 
-                if skuyy_id not in processed_channels:
+                if skuyy_id and skuyy_id not in processed_channels:
                     elem.set("id", skuyy_id)
                     root.append(elem)
                     processed_channels.add(skuyy_id)
@@ -153,9 +131,10 @@ for source in config.get("sources", []):
                 if filter_map is not None and raw_chan_lower not in filter_map:
                     continue
 
-                default_channel = fix_default_id(raw_channel)
                 custom_target = filter_map.get(raw_chan_lower, "") if filter_map else ""
-                skuyy_channel = custom_target if custom_target else clean_to_skuyy(default_channel)
+                skuyy_channel = custom_target if custom_target else clean_to_skuyy(raw_channel)
+                if not skuyy_channel:
+                    continue
 
                 # Proses judul & branding
                 for title in elem.findall("title"):
@@ -171,7 +150,7 @@ for source in config.get("sources", []):
 
                 # Filtering Kategori
                 categories = elem.findall("category")
-                if "beinsport" in default_channel.lower():
+                if "beinsport" in skuyy_channel.lower():
                     for cat in categories:
                         elem.remove(cat)
                     new_cat = ET.SubElement(elem, "category")
@@ -203,5 +182,5 @@ with open(output_file, "rb") as f_in, gzip.open(f"{output_file}.gz", "wb") as f_
     shutil.copyfileobj(f_in, f_out)
 
 print("✅ BERHASIL SINKRON UNTUK SKUYY TV!")
-print(f"[*] Total Channel (.SKUYY): {len(processed_channels)}")
+print(f"[*] Total Channel Unik (.SKUYY): {len(processed_channels)}")
 print(f"[*] Total Jadwal Acara Terproses: {len(processed_programmes)}")
