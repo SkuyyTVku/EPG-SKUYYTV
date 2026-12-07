@@ -837,9 +837,6 @@
     <title>Bali TV (SKUYY TV)</title>
     <desc>Local arts and cultural entertainment programs from Bali, including songs in the Balinese language, Hindu-inspired events and other regional ceremonies, as well as news broadcasts.</desc>
   </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="daaitv.SKUYY">
-    <title>Podcast Nusantara (SKUYY TV)</title>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206223000 +0000" channel="daaitv.SKUYY">
     <title>Sign Off (SKUYY TV)</title>
     <desc>Sign Off.</desc>
@@ -1315,9 +1312,6 @@
   <programme start="20261207234500 +0000" stop="20261208001500 +0000" channel="inewstv.SKUYY">
     <title>Morning Update (SKUYY TV)</title>
   </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="jtv.SKUYY">
-    <title>Stasiun Dangdut (SKUYY TV)</title>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206170300 +0000" channel="jtv.SKUYY">
     <title>Lagu Bagimu Negeri (SKUYY TV)</title>
   </programme>
@@ -1712,8 +1706,8 @@
   <programme start="20261211093000 +0000" stop="20261211100000 +0000" channel="jaktv.SKUYY">
     <title>My Health My Choice (SKUYY TV)</title>
   </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="mnctv.SKUYY">
-    <title>Once Upon A Time In China Town (SKUYY TV)</title>
+  <programme start="20261211100000 +0000" stop="20261211110000 +0000" channel="jaktv.SKUYY">
+    <title>Jendela Tiongkok (SKUYY TV)</title>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="mnctv.SKUYY">
     <title>Suparman Reborn (SKUYY TV)</title>
@@ -1870,10 +1864,6 @@
   </programme>
   <programme start="20261206165500 +0000" stop="20261206174500 +0000" channel="mdtv.SKUYY">
     <title>86 (SKUYY TV)</title>
-  </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="nusantaratv.SKUYY">
-    <title>Kok Bisa Viral (SKUYY TV)</title>
-    <desc>Kok Bisa Viral menyajikan ragam informasi/fakta unik dari dalam ataupun luar negeri secara urutan peringkat.</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="nusantaratv.SKUYY">
     <title>Nusantara Berdendang (SKUYY TV)</title>
@@ -2798,6 +2788,9 @@
   <programme start="20261211090000 +0000" stop="20261211100000 +0000" channel="trans7.SKUYY">
     <title>Makan Receh (SKUYY TV)</title>
   </programme>
+  <programme start="20261211100000 +0000" stop="20261211110000 +0000" channel="trans7.SKUYY">
+    <title>Selebrita Update (SKUYY TV)</title>
+  </programme>
   <programme start="20261206163000 +0000" stop="20261206183000 +0000" channel="transtv.SKUYY">
     <title>Bioskop Trans TV (SKUYY TV)</title>
     <desc>Bioskop Trans TV.</desc>
@@ -3026,9 +3019,6 @@
   </programme>
   <programme start="20261211093000 +0000" stop="20261211103000 +0000" channel="transtv.SKUYY">
     <title>Insert Story (SKUYY TV)</title>
-  </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="tvri.SKUYY">
-    <title>TVRI (SKUYY TV)</title>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206210000 +0000" channel="tvri.SKUYY">
     <title>TVRI (SKUYY TV)</title>
@@ -3351,17 +3341,9 @@
   <programme start="20261209163000 +0000" stop="20261209170000 +0000" channel="tvri.SKUYY">
     <title>TVRI (SKUYY TV)</title>
   </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="vtv.SKUYY">
-    <title>Mr. Bean (SKUYY TV)</title>
-    <desc>Mr. Bean</desc>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261207065900 +0000" channel="vtv.SKUYY">
     <title>Mr. Bean (SKUYY TV)</title>
     <desc>Mr. Bean</desc>
-  </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="aljazeeraenglish.SKUYY">
-    <title>The Art Of Negotiation (SKUYY TV)</title>
-    <desc>The Art Of Negotiation.</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="aljazeeraenglish.SKUYY">
     <title>News: Lives In Focus (SKUYY TV)</title>
@@ -3651,9 +3633,6 @@
     <title>NewsHour: The Wider Story (SKUYY TV)</title>
     <desc>NewsHour: The Wider Story.</desc>
   </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="btv.SKUYY">
-    <title>Gearing Up (SKUYY TV)</title>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206170300 +0000" channel="btv.SKUYY">
     <title>Tanah Airku (SKUYY TV)</title>
   </programme>
@@ -3861,9 +3840,6 @@
   <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="btv.SKUYY">
     <title>TCR World Tour (SKUYY TV)</title>
   </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="bloomberg.SKUYY">
-    <title>Bloomberg Chief Future Officer (SKUYY TV)</title>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="bloomberg.SKUYY">
     <title>Bloomberg Wall Street Week (SKUYY TV)</title>
   </programme>
@@ -4025,9 +4001,6 @@
   </programme>
   <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="bloomberg.SKUYY">
     <title>Bloomberg Tech (SKUYY TV)</title>
-  </programme>
-  <programme start="20261206160300 +0000" stop="20261206170000 +0000" channel="channelnewsasia.SKUYY">
-    <title>The Outbreak Playbook (SKUYY TV)</title>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="channelnewsasia.SKUYY">
     <title>Insight (SKUYY TV)</title>
@@ -4431,17 +4404,9 @@
   <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="cnbc.SKUYY">
     <title>Squawk On The Street (SKUYY TV)</title>
   </programme>
-  <programme start="20261206154500 +0000" stop="20261206170000 +0000" channel="cnn.SKUYY">
-    <title>CNN Indonesia Prime News (SKUYY TV)</title>
-    <desc>CNN Indonesia Prime News</desc>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261207065900 +0000" channel="cnn.SKUYY">
     <title>CNN Indonesia Prime News (SKUYY TV)</title>
     <desc>CNN Indonesia Prime News</desc>
-  </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="dw.SKUYY">
-    <title>Tomorrow Today (SKUYY TV)</title>
-    <desc>Tomorrow Today</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206171500 +0000" channel="dw.SKUYY">
     <title>DW News (SKUYY TV)</title>
@@ -4578,9 +4543,6 @@
   <programme start="20261207030200 +0000" stop="20261207033000 +0000" channel="dw.SKUYY">
     <title>Eco India (SKUYY TV)</title>
     <desc>Eco India</desc>
-  </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="jawapostv.SKUYY">
-    <title>DW Inovator (SKUYY TV)</title>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206170300 +0000" channel="jawapostv.SKUYY">
     <title>Lagu Nasional (SKUYY TV)</title>
@@ -4793,10 +4755,6 @@
   </programme>
   <programme start="20261208163000 +0000" stop="20261208170000 +0000" channel="jawapostv.SKUYY">
     <title>Iptektalk (SKUYY TV)</title>
-  </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="kompastv.SKUYY">
-    <title>Bola Liar (SKUYY TV)</title>
-    <desc>Bola Liar.</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="kompastv.SKUYY">
     <title>Kompas Sepekan (SKUYY TV)</title>
@@ -5140,10 +5098,6 @@
   <programme start="20261211090000 +0000" stop="20261211103000 +0000" channel="kompastv.SKUYY">
     <title>Kompas Petang (SKUYY TV)</title>
   </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="metrotv.SKUYY">
-    <title>Vivi Corrientes (SKUYY TV)</title>
-    <desc>Disfruta de un segmento donde difundimos los atractivos turísticos de la ciudad de Corrientes y del interior de la provincia, destacándose imágenes de los lugares más significativos, históricos, turísticos y culturales que posee el lugar.</desc>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="metrotv.SKUYY">
     <title>En forma - Medicina preventiva (SKUYY TV)</title>
     <desc>Programa dedicado a la difusión de temas médicos. Pone énfasis en la prevención de enfermedades. Además, se entrevista a profesionales de la salud, que trabajan para mejorar la calidad de vida.</desc>
@@ -5360,10 +5314,6 @@
   <programme start="20261207233000 +0000" stop="20261208000000 +0000" channel="metrotv.SKUYY">
     <title>Industria Argentina P.E.M. (SKUYY TV)</title>
     <desc>Segmento de entrevistas donde convocamos a empresarios industriales y funcionarios comprometidos con el proceso de reindustrialización del país, brindándoles un espacio para desarrollar sus inquietudes y proyecciones.</desc>
-  </programme>
-  <programme start="20261206094000 +0000" stop="20261206170000 +0000" channel="nhkworld.SKUYY">
-    <title>The Wakey Show (SKUYY TV)</title>
-    <desc>The Wakey Show.</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206171000 +0000" channel="nhkworld.SKUYY">
     <title>NHK Newsline (SKUYY TV)</title>
@@ -6325,6 +6275,10 @@
     <title>NHK News 7 (SKUYY TV)</title>
     <desc>NHK News 7.</desc>
   </programme>
+  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="nhkworld.SKUYY">
+    <title>Today's Close-Up (SKUYY TV)</title>
+    <desc>Today's Close-Up.</desc>
+  </programme>
   <programme start="20261206103000 +0000" stop="20261206180000 +0000" channel="nhkworldpremium.SKUYY">
     <title>Darwin's Amazing Animals (SKUYY TV)</title>
     <desc>Darwin's Amazing Animals.</desc>
@@ -6729,11 +6683,6 @@
     <title>News (SKUYY TV)</title>
     <desc>News.</desc>
   </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="seatoday.SKUYY">
-    <title>No Data (SKUYY TV)</title>
-    <desc>https://iptv</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW"/>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="seatoday.SKUYY">
     <title>No Data (SKUYY TV)</title>
     <desc>https://iptv</desc>
@@ -7044,9 +6993,6 @@
     <desc>https://iptv</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW"/>
   </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="tvone.SKUYY">
-    <title>Kabar Utama 2 (SKUYY TV)</title>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206183000 +0000" channel="tvone.SKUYY">
     <title>Kabar Petang (SKUYY TV)</title>
   </programme>
@@ -7239,9 +7185,6 @@
   <programme start="20261209163000 +0000" stop="20261209180000 +0000" channel="tvone.SKUYY">
     <title>tvOne (SKUYY TV)</title>
   </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="alquranalkareem.SKUYY">
-    <title>Live From Mekkah (SKUYY TV)</title>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="alquranalkareem.SKUYY">
     <title>Live From Mekkah (SKUYY TV)</title>
   </programme>
@@ -7408,6 +7351,9 @@
     <title>Live From Mekkah (SKUYY TV)</title>
   </programme>
   <programme start="20261211070000 +0000" stop="20261211090000 +0000" channel="alquranalkareem.SKUYY">
+    <title>Live From Mekkah (SKUYY TV)</title>
+  </programme>
+  <programme start="20261211090000 +0000" stop="20261211110000 +0000" channel="alquranalkareem.SKUYY">
     <title>Live From Mekkah (SKUYY TV)</title>
   </programme>
   <programme start="20261206160000 +0000" stop="20261206173000 +0000" channel="ajwatv.SKUYY">
@@ -7689,9 +7635,6 @@
   <programme start="20261209160000 +0000" stop="20261209173000 +0000" channel="ajwatv.SKUYY">
     <title>Ftv Islami (SKUYY TV)</title>
     <desc>Ftv Islami.</desc>
-  </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="tawaf.SKUYY">
-    <title>DMI TV (SKUYY TV)</title>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="tawaf.SKUYY">
     <title>DMI TV (SKUYY TV)</title>
@@ -8299,8 +8242,8 @@
   <programme start="20261211100000 +0000" stop="20261211103000 +0000" channel="tawaf.SKUYY">
     <title>DMI TV (SKUYY TV)</title>
   </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="animax.SKUYY">
-    <title>Grand Blue (SKUYY TV)</title>
+  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="tawaf.SKUYY">
+    <title>DMI TV (SKUYY TV)</title>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="animax.SKUYY">
     <title>Grand Blue (SKUYY TV)</title>
@@ -8490,10 +8433,6 @@
   </programme>
   <programme start="20261208000000 +0000" stop="20261208003000 +0000" channel="animax.SKUYY">
     <title>Fruits Basket (SKUYY TV)</title>
-  </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="aniplus.SKUYY">
-    <title>The Rising of the Shield Hero (SKUYY TV)</title>
-    <desc>Glass is revealed to be L'Arc's comrade—A hero from another world. Naofumi endures their combined attacks and again questions himself if really wishes to protect this world….</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="aniplus.SKUYY">
     <title>The Rising of the Shield Hero Season 2 (SKUYY TV)</title>
@@ -10049,10 +9988,6 @@
   <programme start="20261209130000 +0000" stop="20261209132500 +0000" channel="dreamworks.SKUYY">
     <title>The Epic Tales Of Captain... (SKUYY TV)</title>
   </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="horee.SKUYY">
-    <title>Masha &amp; The Bear (SKUYY TV)</title>
-    <desc>Seekor beruang sirkus pensiunan menetap di hutan dan bersiap untuk kehidupan baru yang tenang dikelilingi oleh kedamaian dan ketenangan sampai dia diperkenalkan dengan seorang gadis kecil petualang bernama Masha. Masha adalah seorang gadis Rusia yang tinggal di hutan bersama babi, kambing, dan anjingnya.</desc>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="horee.SKUYY">
     <title>Keluarga Somat (SKUYY TV)</title>
     <desc>Serial Animasi Keluarga yang membahas kehidupan masyarakat sehari-hari melalui tokoh utama, Pak Somat , Bu Inah, Dudung, Ninung dan warga lainnya yang ber-Bhinneka Tunggal Ika.</desc>
@@ -11046,10 +10981,6 @@
   </programme>
   <programme start="20261209105000 +0000" stop="20261209111500 +0000" channel="nickelodeon.SKUYY">
     <title>Henry Danger (SKUYY TV)</title>
-  </programme>
-  <programme start="20261206091500 +0000" stop="20261206170000 +0000" channel="nickelodeonjr.SKUYY">
-    <title>Barbapapa: Big Happy Family! (SKUYY TV)</title>
-    <desc>Barbapapa: Big Happy Family!</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206172000 +0000" channel="nickelodeonjr.SKUYY">
     <title>Rubble &amp; Crew (SKUYY TV)</title>
@@ -14071,11 +14002,6 @@
     <title>Ghost Adventures (SKUYY TV)</title>
     <desc>Zak and the crew arrive in Pacific Grove, California, to investigate a doll shop overwhelmed by a dark energy.</desc>
   </programme>
-  <programme start="20261206163500 +0000" stop="20261206170000 +0000" channel="hgtv.SKUYY">
-    <title>My Lottery Dream Home S16 (SKUYY TV)</title>
-    <desc>Gold star do-gooders scratch up a $5 million win, and now David steps in to help find their dream home in Pensacola, Florida. S16 E10</desc>
-    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000227X858040.jpg"/>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206172500 +0000" channel="hgtv.SKUYY">
     <title>House Hunters S189 (SKUYY TV)</title>
     <desc>A family searches for a vacation home in Palm Coast, Florida. He wants a condo with low maintenance, while she's looking for a bigger place. S189 E5</desc>
@@ -15629,9 +15555,6 @@
   <programme start="20261209163500 +0000" stop="20261209172500 +0000" channel="lovenature.SKUYY">
     <title>Gangs Of Lemur Island (SKUYY TV)</title>
   </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="arirang.SKUYY">
-    <title>Gugak: The Music Of Korea (SKUYY TV)</title>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="arirang.SKUYY">
     <title>Simply K-Pop 2026 (SKUYY TV)</title>
   </programme>
@@ -16608,9 +16531,6 @@
   <programme start="20261211094500 +0000" stop="20261211103500 +0000" channel="crimeinvestigation.SKUYY">
     <title>Undercover: On Tape, Ep 7 (SKUYY TV)</title>
     <desc>Undercover: On Tape, Ep 7.</desc>
-  </programme>
-  <programme start="20261206165600 +0000" stop="20261206165900 +0000" channel="fashion.SKUYY">
-    <title>ID Collection. Barbara Bui FW 20-21 (SKUYY TV)</title>
   </programme>
   <programme start="20261206165900 +0000" stop="20261206170700 +0000" channel="fashion.SKUYY">
     <title>ID Journal. Ukrainian Fashion Week FW 20-21 (SKUYY TV)</title>
@@ -18187,10 +18107,8 @@
   <programme start="20261211083500 +0000" stop="20261211092500 +0000" channel="rockentertainment.SKUYY">
     <title>Accident, Suicide... S6, Ep 10 (SKUYY TV)</title>
   </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="one.SKUYY">
-    <title>No Data (SKUYY TV)</title>
-    <desc>https://iptv</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW"/>
+  <programme start="20261211092500 +0000" stop="20261211110000 +0000" channel="rockentertainment.SKUYY">
+    <title>The Legend 2 (SKUYY TV)</title>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="one.SKUYY">
     <title>No Data (SKUYY TV)</title>
@@ -19805,10 +19723,6 @@
   <programme start="20261209120500 +0000" stop="20261209140000 +0000" channel="cinemax.SKUYY">
     <title>THE BROTHERS GRIMM (SKUYY TV)</title>
     <desc>Will and Jake Grimm are travelling con artists who encounter a fairytale curse, which requires genuine courage instead of their usual bogus exorcisms.</desc>
-  </programme>
-  <programme start="20261206153000 +0000" stop="20261206170000 +0000" channel="citradrama.SKUYY">
-    <title>Telolet Cinta Di Angkot No 28 (SKUYY TV)</title>
-    <desc>Ridwan (Naufal Samudra), seorang vokalis band Rocker. Ridwan pergi dari rumah karena tak mau dijodohkan oleh mamanya, Ridwan juga kabur dari kejaran Debt Collector dan pergi ke sebuah desa. Suatu ketika, Ridwan menyamar menjadi Rimba dan bertemu Anty (Yuki Kato), seorang gadis dengan pergaulan bebas. Ridwan bekerja narik angkot milik Abah Bahri dan tinggal bersamanya, kebetulan Abah Bahri merupakan Ayah dari Anty.</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206182500 +0000" channel="citradrama.SKUYY">
     <title>Benci Cinta Beda Tipis, I Love You Manis (SKUYY TV)</title>
@@ -21766,9 +21680,6 @@
   <programme start="20261209164500 +0000" stop="20261209184500 +0000" channel="hitsmovies.SKUYY">
     <title>Teenage Mutant Ninja Turtles 2 (SKUYY TV)</title>
   </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="hits.SKUYY">
-    <title>Bewitched (SKUYY TV)</title>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="hits.SKUYY">
     <title>Beverly Hills 90210 (SKUYY TV)</title>
   </programme>
@@ -21879,10 +21790,6 @@
   </programme>
   <programme start="20261207233000 +0000" stop="20261208003000 +0000" channel="hits.SKUYY">
     <title>Xena: Warrior... (SKUYY TV)</title>
-  </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="hitsnow.SKUYY">
-    <title>FBI S9, Ep 8 (SKUYY TV)</title>
-    <desc>The ninth season follows the FBI’s New York team as they investigate major cases involving terrorism, organized crime, and counterintelligence. The season also explores OA’s changing role and Maggie’s new partnership as the team faces new challenges.</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="hitsnow.SKUYY">
     <title>Matlock S2: Prior Bad Acts (SKUYY TV)</title>
@@ -22973,10 +22880,6 @@
     <desc lang="en">The movie name is yet to be announced by the channel.</desc>
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/PROGRAM/LIVETV_PROGRAM_STAR_MOVIES_SELECT_HD_254781_11DEC120000_11DEC150000/images/LANDSCAPE_169/1722674273000_StarMoviesSelectHD_Movie_254781.jpg"/>
   </programme>
-  <programme start="20261206154000 +0000" stop="20261206170000 +0000" channel="warnertv.SKUYY">
-    <title>War Dogs (SKUYY TV)</title>
-    <desc>Jonah Hill dan Miles Teller membintangi kisah nyata tentang dua anak pecandu ganja yang akhirnya menjadi pedagang senjata besar untuk Pemerintah AS.</desc>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206174000 +0000" channel="warnertv.SKUYY">
     <title>War Dogs (SKUYY TV)</title>
     <desc>Jonah Hill dan Miles Teller membintangi kisah nyata tentang dua anak pecandu ganja yang akhirnya menjadi pedagang senjata besar untuk Pemerintah AS.</desc>
@@ -23096,9 +22999,6 @@
   <programme start="20261207080000 +0000" stop="20261207082500 +0000" channel="warnertv.SKUYY">
     <title>The Big Bang Theory S8, Ep. 12 (SKUYY TV)</title>
     <desc>Raj awaits data from a space probe in which he was involved.</desc>
-  </programme>
-  <programme start="20261206140000 +0000" stop="20261206170000 +0000" channel="zeebioskop.SKUYY">
-    <title>Baby John (SKUYY TV)</title>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206200000 +0000" channel="zeebioskop.SKUYY">
     <title>Sooryavanshi (SKUYY TV)</title>
@@ -23225,6 +23125,9 @@
   </programme>
   <programme start="20261211050000 +0000" stop="20261211080000 +0000" channel="zeebioskop.SKUYY">
     <title>Bharat (SKUYY TV)</title>
+  </programme>
+  <programme start="20261211080000 +0000" stop="20261211110000 +0000" channel="zeebioskop.SKUYY">
+    <title>Saheb Biwi Aur Gangster 3 (SKUYY TV)</title>
   </programme>
   <programme start="20261206163000 +0000" stop="20261206230000 +0000" channel=".SKUYY">
     <title>Eightfm@ 8tv (SKUYY TV)</title>
@@ -23691,6 +23594,11 @@
     <desc>E276 Zhi Han dan Qing Tian menyambut Yi Lin pada hari Yi Lin dilepaskan dari penjara. Mereka diserang oleh Meng Zi yang sengaja mengadakan rakaman laporan cuaca di pintu penjara.</desc>
     <icon src="https://iptv-epg.org/images/Di8Z-ZKKIvEq308Z2Wz7DI7cv430HWwFJjEMqmn9vXZudpYIxpK5ZrWOd8bHbFtHLZBh69uEJbUvrz4TZObSV8lhBUxHc2AffDTYHR35t5xMt91J4gQW26N787vRHjlsbN4vBhJ0G4S_xp0bgDWa2omNBaC43Z9xpdQMZOrLSIFTJtMPeQ60KPu3G-rQ"/>
   </programme>
+  <programme start="20261211100000 +0000" stop="20261211110000 +0000" channel=".SKUYY">
+    <title>8 E-Pulse (SKUYY TV)</title>
+    <desc>Rancangan ini dibawakan khas untuk tontonan umum.</desc>
+    <icon src="https://iptv-epg.org/images/Di8Z-ZKKIvEq308Z2Wz7DI7cv430HWwFJjEMqmn9vXZudpYIxpK5ZrWOd8bHbFtHLZBh69uEJbUvrz4TZObSV8lhBUxHc2AffDTYHR35t5xMt91J4gQW26N787vRHjlsbN4vBhJ0G4S_xp0bgDWa2omNBaC43Z9xpdQMZOrLSIFTJtMPeQ60KPu3G-rQ"/>
+  </programme>
   <programme start="20261206153000 +0000" stop="20261206171900 +0000" channel="astroaura.SKUYY">
     <title>Patroli (SKUYY TV)</title>
     <desc>This program show news about crimes, missing persons, and natural disasters that have occurred in Indonesia.</desc>
@@ -24066,10 +23974,6 @@
     <desc>A special event that brings together the lead actors and actresses of the TV series *Asmara Gen Z* with their loyal fans in an interactive and exciting atmosphere's performances.</desc>
     <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/KZCDO.jpg"/>
   </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="astroawanimy.SKUYY">
-    <title>AWANI Global (SKUYY TV)</title>
-    <desc>AWANI Global meneroka isu-isu hubungan antarabangsa dan serantau serta kesan kepada Malaysia setiap Ahad, jam 9:00 malam.</desc>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="astroawanimy.SKUYY">
     <title>Buletin Awani (SKUYY TV)</title>
     <desc>Laporan perkembangan berita dalam dan luar negara.</desc>
@@ -24425,11 +24329,6 @@
   <programme start="20261208083000 +0000" stop="20261208090000 +0000" channel="astroawanimy.SKUYY">
     <title>Buletin Awani (SKUYY TV)</title>
     <desc>Laporan perkembangan berita dalam dan luar negara.</desc>
-  </programme>
-  <programme start="20261206153000 +0000" stop="20261206170000 +0000" channel="astrooasis.SKUYY">
-    <title>Aku Bukan Malaikat (SKUYY TV)</title>
-    <desc>Firdaus Wong menceritakan perjalanan hidupnya sebelum bergelar Muallaf. Penghijrahan beliau terdetik dari sebuah kisah Angin lalu memeluk Islam dan meluaskan Dakwah ke 5 Benua di dunia.</desc>
-    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/IRFDQ.jpg"/>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206172500 +0000" channel="astrooasis.SKUYY">
     <title>Rasa Halal Antarabangsa (SKUYY TV)</title>
@@ -24985,11 +24884,6 @@
     <title>Riwayat Akhir Zaman Musim 7 (SKUYY TV)</title>
     <desc>Riwayat Akhir Zaman musim ketujuh menjejaki dan menghayati peristiwa-peristiwa yang akan dilalui oleh kita semua pada akhir zaman.</desc>
     <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/AstroOasis_2024_IVP_LAND_1280x720.jpg"/>
-  </programme>
-  <programme start="20261206160100 +0000" stop="20261206170000 +0000" channel="astroprima.SKUYY">
-    <title>MLM Tergempak 2018 (SKUYY TV)</title>
-    <desc>Demam MLM masih terasa? Saksikan kompilasi terbaik daripada MLM 2018 yang menampilkan finalis dan juga juara MLM 2018.</desc>
-    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/IWBZA.jpg"/>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206175500 +0000" channel="astroprima.SKUYY">
     <title>Tanya Sama Pokok (SKUYY TV)</title>
@@ -25745,11 +25639,6 @@
     <title>Petrosains 2026 Filler (SKUYY TV)</title>
     <desc>Jom belajar bersama Petrosains!</desc>
     <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/AstroPrima_2024_IVP_LAND_917x516.jpg"/>
-  </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="astrorania.SKUYY">
-    <title>Cinta Setelah Cinta (SKUYY TV)</title>
-    <desc>Starla and Niko are a perfect couple with two children. Niko is secretly having an affair with their old friend, Ayu. When Ayu's husband, Ilham, catches them, a high-speed chase ends in a tragic accident.</desc>
-    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/KZKIL.jpg"/>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206174900 +0000" channel="astrorania.SKUYY">
     <title>Halo Selebriti (SKUYY TV)</title>
@@ -26968,10 +26857,6 @@
     <desc>Kisah seekor kucing yang bernama Yama dan mempunyai kuasa hebat yang mampu menukarkannya kepada Sumo Mouse.</desc>
     <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/ivp_default_1029_IVP_LAND_1280x720.jpg"/>
   </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="tv3.SKUYY">
-    <title>Dekatkan Jarak Kita Ep02 (SKUYY TV)</title>
-    <desc>Mengimbas kembali 18 tahun lalu Idrus dan Ummi Khadijah berkahwin dan dikurniakan sepasang anak kembar bernama Tashriq dan Sofiya. Idrus kemudian meninggal dunia akibat serangan jantung.</desc>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="tv3.SKUYY">
     <title>The Making of Fathi Gabrielle Ep01 (SKUYY TV)</title>
     <desc>Saksikan pembikinan eksklusif drama Samarinda 'Fathi Gabrielle' terbitan Sha's Media dan arahan Eoon Suhaini, yang menampilkan gandingan teraju Nabil Aqil dan Alya Iman</desc>
@@ -27239,11 +27124,6 @@
   <programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="tv3.SKUYY">
     <title>Tertulis Kita Sampai Syurga (SKUYY TV)</title>
     <desc>Naufal mendakwa dirinya sudah berubah dan cuba mendekati Arya dengan alasan mahu memulakan hidup baharu.</desc>
-  </programme>
-  <programme start="20261206165000 +0000" stop="20261206170000 +0000" channel="tv9.SKUYY">
-    <title>Senang Terhibur Shorts (SKUYY TV)</title>
-    <desc>Ryzal Jaafar, Siti Elizad dan Syazwan, berentap dalam cabaran gerak bibir tanpa suara (lip sync), meneka judul lagu dan melukis menggunakan mulut. Syazwan berjaya memenangi pusingan ini. E5</desc>
-    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/TV9_NEW_IVP_LAND_1280x720.jpg"/>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206183000 +0000" channel="tv9.SKUYY">
     <title>Bella (SKUYY TV)</title>
@@ -27875,10 +27755,10 @@
     <desc>Blippi dan D. Bo bertemu Dwayne, si batu, yang membawa mereka ke satu pengembaraan menyusuri sebuah sungai gunung. E64</desc>
     <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/TV9_NEW_IVP_LAND_1280x720.jpg"/>
   </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="tvokey.SKUYY">
-    <title>Santan Cita Rasa Asia (SKUYY TV)</title>
-    <desc>Memaparkan pelbagai jenis resipi menarik berasaskan santan.</desc>
-    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/Okey_2026_new_IVP_LAND_1280x720.jpg"/>
+  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="tv9.SKUYY">
+    <title>Supa Strikas (SKUYY TV)</title>
+    <desc>Supa Strikas bersedia untuk perlawanan dengan Iron Tank F.C di stadium Fortress hujung minggu ini. E34</desc>
+    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/TV9_NEW_IVP_LAND_1280x720.jpg"/>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="tvokey.SKUYY">
     <title>Weekend Breakaway (SKUYY TV)</title>
@@ -28775,10 +28655,6 @@
   <programme start="20261211100000 +0000" stop="20261211103000 +0000" channel="astroarena.SKUYY">
     <title>Highlights CelcomDigi Sepak Takraw League 2026 GP NS: Match 3 (SKUYY TV)</title>
     <desc>Highlights from CelcomDigi Sepak Takraw League 2026 GP NS: Match 3.</desc>
-  </programme>
-  <programme start="20261206153000 +0000" stop="20261206170000 +0000" channel="astroarena2.SKUYY">
-    <title>Highlights Premier League 2026/27 (SKUYY TV)</title>
-    <desc>Highlights of the exciting matches of the Premier League 2026/27.</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="astroarena2.SKUYY">
     <title>AFC Champions League Two: Lion City vs Tai Po (SKUYY TV)</title>
@@ -31976,9 +31852,6 @@
     <desc>Catch our collection of Manchester United Top 20 Goals.</desc>
     <category>Sports</category>
   </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="fightsports.SKUYY">
-    <title>FS MMA: Cung Le Vs Morgan (SKUYY TV)</title>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206193000 +0000" channel="fightsports.SKUYY">
     <title>Mega Fights S1, Ep 21 (SKUYY TV)</title>
   </programme>
@@ -32366,6 +32239,9 @@
   <programme start="20261211093000 +0000" stop="20261211100000 +0000" channel="fightsports.SKUYY">
     <title>Wide World Of Fights S3, Ep 21 (SKUYY TV)</title>
   </programme>
+  <programme start="20261211100000 +0000" stop="20261211110000 +0000" channel="fightsports.SKUYY">
+    <title>FS MMA: Ligouri Vs Oganov (SKUYY TV)</title>
+  </programme>
   <programme start="20261206162500 +0000" stop="20261206183000 +0000" channel="soccerchannel.SKUYY">
     <title>Bundesliga: ELV Vs VFB (SKUYY TV)</title>
   </programme>
@@ -32705,9 +32581,6 @@
   <programme start="20261209160000 +0000" stop="20261209180000 +0000" channel="sportstars.SKUYY">
     <title>ACL Two: WAH Vs NAS (SKUYY TV)</title>
   </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="sportstars2.SKUYY">
-    <title>Best Of Badminton (SKUYY TV)</title>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="sportstars2.SKUYY">
     <title>Macau Grand Prix: F4 Main Race (SKUYY TV)</title>
   </programme>
@@ -32876,9 +32749,6 @@
   <programme start="20261209160000 +0000" stop="20261209180000 +0000" channel="sportstars2.SKUYY">
     <title>ACL Elite: NAH Vs FAI (SKUYY TV)</title>
   </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="sportstars3.SKUYY">
-    <title>V-League Men (SKUYY TV)</title>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="sportstars3.SKUYY">
     <title>Timnas Special (SKUYY TV)</title>
   </programme>
@@ -32986,9 +32856,6 @@
   </programme>
   <programme start="20261209150000 +0000" stop="20261209170000 +0000" channel="sportstars3.SKUYY">
     <title>Best Of Badminton (SKUYY TV)</title>
-  </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="sportstars4.SKUYY">
-    <title>V-League Men (SKUYY TV)</title>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="sportstars4.SKUYY">
     <title>Timnas Special (SKUYY TV)</title>
@@ -34422,10 +34289,6 @@
     <title>Premier League: Newcastle Utd vs Manchester Utd (SKUYY TV)</title>
     <desc>Premier League: Full match replay of Newcastle Utd vs Manchester Utd.</desc>
   </programme>
-  <programme start="20261206135000 +0000" stop="20261206170000 +0000" channel="astropremierleague2.SKUYY">
-    <title>LIVE: Premier League: Everton vs Fulham (SKUYY TV)</title>
-    <desc>Premier League 2026/27: Match Week 14: Everton vs Fulham, from Hill Dickinson Stadium, Liverpool, England. Kick Off 2pm.</desc>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="astropremierleague2.SKUYY">
     <title>Premier League: Aston Villa vs Crystal Palace (SKUYY TV)</title>
     <desc>Premier League 2026/27: Match Week 14: Full match replay of Aston Villa vs Crystal Palace, from Villa Park, Birmingham, England.</desc>
@@ -35033,6 +34896,10 @@
   <programme start="20261211100000 +0000" stop="20261211103000 +0000" channel="astropremierleague2.SKUYY">
     <title>Netbusters: MW14 (SKUYY TV)</title>
     <desc>A fast-paced music and commentary driven ISO angle highlights show featuring every game and every goal from each match round.</desc>
+  </programme>
+  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="astropremierleague2.SKUYY">
+    <title>Fantasy Show (SKUYY TV)</title>
+    <desc>Sports show.</desc>
   </programme>
   <programme start="20261206161000 +0000" stop="20261206180000 +0000" channel="astropremierleague3.SKUYY">
     <title>Astro Premier League 3 (SKUYY TV)</title>
@@ -35722,10 +35589,6 @@
   <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="liveevent1.SKUYY">
     <title>ON KALAU ADA EVENT (SKUYY TV)</title>
   </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="championsgolf2.SKUYY">
-    <title>LPGA 2026 KPMG FEATURED GRP WOMENS (SKUYY TV)</title>
-    <desc>DAY 4.</desc>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206223000 +0000" channel="championsgolf2.SKUYY">
     <title>HSBC WOMEN'S WORLD CHAMPIONSHIP (SKUYY TV)</title>
     <desc>ROUND 3.</desc>
@@ -36341,11 +36204,6 @@
   </programme>
   <programme start="20261209153000 +0000" stop="20261209170000 +0000" channel="spotv2.SKUYY">
     <title>FIA TCR World Tour: Macau (SKUYY TV)</title>
-  </programme>
-  <programme start="20261206050000 +0000" stop="20261206170000 +0000" channel="billiard.SKUYY">
-    <title lang="en">Billiard TV Spotlight (SKUYY TV)</title>
-    <desc lang="en">Catch Aloysius Yapp in action during this premier Billiard TV Best of the Best event.</desc>
-    <icon src="https://zpmc.tmsimg.com/assets/p34646957_b_v13_aa.jpg?w=200"/>
   </programme>
   <programme start="20261206170000 +0000" stop="20261207010000 +0000" channel="billiard.SKUYY">
     <title lang="en">Billiard TV Spotlight (SKUYY TV)</title>
@@ -37716,11 +37574,6 @@
   <programme start="20261207003000 +0000" stop="20261207010000 +0000" channel="beinsport1fr.SKUYY">
     <title>beIN Zap (SKUYY TV)</title>
     <desc>(Magazine sportif)</desc>
-    <category>Sports</category>
-  </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="beinsport3fr.SKUYY">
-    <title>Basket-ball: Euroligue masculine (FC Bayern Munchen / Paris Basketball. Euroligue masculine. 15e jou (SKUYY TV)</title>
-    <desc>Euroligue masculine. 15e journée. FC Bayern Munchen / Paris Basketball. Basket-ball</desc>
     <category>Sports</category>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206174500 +0000" channel="beinsport3fr.SKUYY">
@@ -39577,10 +39430,6 @@
     <title>FIS Skispringen Weltcup - Wisla: Einzelspringen: Mnner: HS 134 (SKUYY TV)</title>
     <desc>Live-Übertragung des sechsten Einzelspringens der Männer in der Weltcup-Saison 2026/2027 aus Wisla. (Sports, Sports event, Ski Jumping) - 20261208</desc>
     <icon src="https://ebyl.tmsimg.com/assets/p488856_b_h9_bl.jpg"/>
-  </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="eurosport2.SKUYY">
-    <title>No Data (SKUYY TV)</title>
-    <desc>https://iptv</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="eurosport2.SKUYY">
     <title>No Data (SKUYY TV)</title>
@@ -41457,11 +41306,6 @@
     <desc>Italian aerobatic pilot Dario Costa clears Turkey's dual Çatalca Tunnels in Istanbul at 250kph in just 40 seconds.</desc>
     <icon src="https://jrsy.tmsimg.com/assets/p20829657_i_h9_aa.jpg"/>
   </programme>
-  <programme start="20261206143000 +0000" stop="20261206170000 +0000" channel="rmcsport1.SKUYY">
-    <title lang="fr">Judo : Grand Chelem Tokyo (SKUYY TV)</title>
-    <desc lang="fr">Le Grand Chelem de Tokyo, également appelé Coupe Jigoro Kano, est l'un des tournois les plus prestigieux du circuit mondial de judo.</desc>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/7/15438775.jpg"/>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206193000 +0000" channel="rmcsport1.SKUYY">
     <title lang="fr">Judo : Grand Chelem Tokyo (SKUYY TV)</title>
     <desc lang="fr">Le Grand Chelem de Tokyo, également appelé Coupe Jigoro Kano, est l'un des tournois les plus prestigieux du circuit mondial de judo.</desc>
@@ -41777,11 +41621,6 @@
     <title lang="fr">UFC : Confrence de presse (SKUYY TV)</title>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/1/1/15434114.jpg"/>
   </programme>
-  <programme start="20261206130000 +0000" stop="20261206170000 +0000" channel="rmcsport2.SKUYY">
-    <title>Programme communiquer (SKUYY TV)</title>
-    <desc>Il n'y a pas encore de programme spécifique. Il attend toujours d'être déterminé par la chaîne qui le diffusera.</desc>
-    <icon src="https://ebyl.tmsimg.com/assets/p514472_b_h9_ee.jpg"/>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206210000 +0000" channel="rmcsport2.SKUYY">
     <title>Programme communiquer (SKUYY TV)</title>
     <desc>Il n'y a pas encore de programme spécifique. Il attend toujours d'être déterminé par la chaîne qui le diffusera.</desc>
@@ -41846,10 +41685,6 @@
     <title>Programme communiquer (SKUYY TV)</title>
     <desc>Il n'y a pas encore de programme spécifique. Il attend toujours d'être déterminé par la chaîne qui le diffusera.</desc>
     <icon src="https://ebyl.tmsimg.com/assets/p514472_b_h9_ee.jpg"/>
-  </programme>
-  <programme start="20261206130000 +0000" stop="20261206170000 +0000" channel="rmcsport3.SKUYY">
-    <title>Programme communiquer (SKUYY TV)</title>
-    <desc>Il n'y a pas encore de programme spécifique. Il attend toujours d'être déterminé par la chaîne qui le diffusera.</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206210000 +0000" channel="rmcsport3.SKUYY">
     <title>Programme communiquer (SKUYY TV)</title>
@@ -42431,10 +42266,6 @@
     <title>2026: Punjab Kings vs. Mumbai Indians 58th Match-TATA IPL Highlights (SKUYY TV)</title>
     <desc>2026: Punjab Kings vs. Mumbai Indians 58th Match;A detailed revisit of match highlights of the Indian Premier League cricket tournament.</desc>
   </programme>
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="starsportsselect2.SKUYY">
-    <title>PL Moments (SKUYY TV)</title>
-    <desc>Relive memorable Premiere League moments, from iconic goals to thrilling matches.</desc>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="starsportsselect2.SKUYY">
     <title>PL: The Big Interview (SKUYY TV)</title>
     <desc>The host talks to the players of Premier League about their journeys and achievements.</desc>
@@ -43010,10 +42841,6 @@
   <programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="skysportf1.SKUYY">
     <title>Abu Dhabi F1 GP: Qualifying (SKUYY TV)</title>
     <desc>The starting grid for the season-ending Abu Dhabi Grand Prix is set with qualifying as the drivers attempt to battle their way through to the Q3 top-10 shootout for a shot at pole. (05.12)</desc>
-  </programme>
-  <programme start="20261206164500 +0000" stop="20261206170000 +0000" channel="skysportfootball.SKUYY">
-    <title>EFL 26/27: Sheff Utd v West Ham (SKUYY TV)</title>
-    <desc>Sheffield United play host to West Ham at Bramall Lane in the Sky Bet Championship. (04.12)</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206171500 +0000" channel="skysportfootball.SKUYY">
     <title>EFL 26/27: Bolton v Blackburn (SKUYY TV)</title>
@@ -46221,6 +46048,10 @@
     <desc lang="pt">Fora de Horas: Sem Transmissão.</desc>
     <icon src="https://cdn-er-images.online.meo.pt/eemstb/ImageHandler.ashx?chCallLetter=SPT3HD&amp;progTitle=Fora%20de%20Horas%3A%20Sem%20Transmiss%C3%A3o&amp;profile=16_9&amp;profileFallback=false&amp;noFallback=true&amp;appSource=PC_CHROME_PWA&amp;width=480&amp;csf"/>
   </programme>
+  <programme start="20261211083000 +0000" stop="20261211110000 +0000" channel="sporttv3.SKUYY">
+    <title lang="pt">Golfe: Mauritius Open 2. Dia - DP World Tour (SKUYY TV)</title>
+    <desc lang="pt">Transmissão do Torneio de Golfe, integrado na DP World Tour.</desc>
+  </programme>
   <programme start="20261206163200 +0000" stop="20261206172900 +0000" channel="sporttv4.SKUYY">
     <title lang="pt">MotoGP: GP Valncia (SKUYY TV)</title>
     <desc lang="pt">O MotoGP é a competição máxima do motociclismo e onde estão os melhores pilotos.</desc>
@@ -46979,10 +46810,6 @@
     <desc lang="pt">Análise e comentário da Liga Europa.</desc>
     <icon src="https://cdn-er-images.online.meo.pt/eemstb/ImageHandler.ashx?chCallLetter=SPT5HD&amp;progTitle=Liga%20Europa%3A%20Os%20Golos&amp;profile=16_9&amp;profileFallback=false&amp;noFallback=true&amp;appSource=PC_CHROME_PWA&amp;width=480&amp;csf"/>
   </programme>
-  <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="thetennischannel.SKUYY">
-    <title>2026 ATP Finals (SKUYY TV)</title>
-    <desc>2026 ATP Finals</desc>
-  </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="thetennischannel.SKUYY">
     <title>2026 ATP Finals (SKUYY TV)</title>
     <desc>2026 ATP Finals</desc>
@@ -47260,13 +47087,10 @@
     <desc lang="en">A whole generation of tennis stars honed their skills at the Bollettieri Tennis Academy in Bradenton, Fla.</desc>
     <icon src="https://zpmc.tmsimg.com/assets/p34603242_b_v13_ac.jpg?w=200"/>
   </programme>
-  <programme start="20261206140000 +0000" stop="20261206170000 +0000" channel="tntsports1.SKUYY">
-    <title lang="en">Live FA Cup: AFC Fylde v Luton (SKUYY TV)</title>
-    <desc lang="en">National League side AFC Fylde seek an FA Cup second-round upset as they welcome Jack Wilshere's League One side Luton Town to Mill Farm.</desc>
-    <icon src="https://images.metadata.sky.com/pd-image/d51fd9b4-d873-4fd5-a0f9-743f069e930d/16-9/640"/>
-    <rating>
-      <value>M</value>
-    </rating>
+  <programme start="20261211003000 +0000" stop="20261211110000 +0000" channel="tennischannel.SKUYY">
+    <title lang="en">2026 Next Gen ATP Finals (SKUYY TV)</title>
+    <desc lang="en">From Reggio Calabria, Italy.</desc>
+    <icon src="https://zpmc.tmsimg.com/assets/p34799771_b_v13_aa.jpg?w=200"/>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206200000 +0000" channel="tntsports1.SKUYY">
     <title lang="en">Live FA Cup: Plymouth P. v Barnet (SKUYY TV)</title>
@@ -50950,6 +50774,14 @@
       <value>M</value>
     </rating>
   </programme>
+  <programme start="20261211101500 +0000" stop="20261211110000 +0000" channel="tntsports4.SKUYY">
+    <title lang="en">Live Skeleton: IBSF World Cup (SKUYY TV)</title>
+    <desc lang="en">The men open the skeleton action in Innsbruck with the first run, as the sliders chase a place in the top 20 who go through to the second run.</desc>
+    <icon src="https://images.metadata.sky.com/pd-image/ecb8c0f4-f380-43e6-b0bd-7bfdce15bf76/16-9/640"/>
+    <rating>
+      <value>M</value>
+    </rating>
+  </programme>
   <programme start="20261206151000 +0000" stop="20261206171500 +0000" channel="ziggosport1.SKUYY">
     <title lang="nl">LaLiga: Athletic Club - Real Madrid (SKUYY TV)</title>
     <desc lang="nl">Verslag van de Spaanse LaLiga.
@@ -54094,15 +53926,6 @@ Afl. 33:.</desc>
     <desc lang="nl">Neem een kijkje achter de schermen van de grootste comeback in de sportgeschiedenis, terwijl de pas gekroonde MotoGP-wereldkampioen en degenen die hem het meest nabij stonden het onbekende verhaal van zijn reis terug naar de top vertellen.
 Afl. 24:.</desc>
     <icon src="https://cdn.images.simply.tv/14377102696786508386.jpg"/>
-    <rating>
-      <value>AL</value>
-    </rating>
-  </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="ziggosport4.SKUYY">
-    <title lang="nl">ATP Tour - This Week (SKUYY TV)</title>
-    <desc lang="nl">Het laatste nieuws en achtergronden uit de ATP World Tour en de wereld van het mannentennis.
-Afl. 47 van seizoen 2026.</desc>
-    <icon src="https://cdn.images.simply.tv/5448119615170497348.jpg"/>
     <rating>
       <value>AL</value>
     </rating>
