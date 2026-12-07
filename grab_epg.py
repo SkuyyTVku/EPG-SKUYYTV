@@ -26,28 +26,48 @@ HEADERS = {
 }
 
 # ==========================================================
-# 2. KONVERSI BERSIH KE AKHIRAN .SKUYY SAJA
+# 2. KONVERSI BERSIH KE AKHIRAN .SKUYY + TAG REGION BEIN
 # ==========================================================
-def clean_to_skuyy(original_id):
+def parse_skuyy_id(original_id):
     """
-    Membersihkan angka acak, tag kualitas, dan semua akhiran negara/domain
-    (.id, .my, .sg, .ind, .in, .uk, .us, .fr, .nl, dll) menjadi format tunggal .SKUYY
+    Mengonversi ID channel ke format bersih .SKUYY.
+    Khusus grup beIN Sports, mempertahankan tag region (id, my, fr, au) di akhir ID.
+    Mengembalikan tuple: (skuyy_id, region_tag)
     """
     if not original_id:
-        return ""
+        return "", ""
 
     clean = original_id.lower().strip()
 
     # 1. Hapus angka acak di awal ID (Contoh: '28rtv.id' -> 'rtv.id')
-    clean = re.sub(r'^\d+(?=[a-z])', '', clean)
+    clean = re.sub(r'^\d+[\._-]?(?=[a-z])', '', clean)
 
     # 2. Hapus tag kualitas dalam kurung
     for tag in [".(hd)", "(hd)", ".(sd)", "(sd)", ".(fhd)", "(fhd)", ".(uhd)", "(uhd)"]:
         clean = clean.replace(tag, "")
 
-    # 3. Khusus beIN Sports: gabung kode region agar jadwal ID/MY/FR tidak tertimpa
+    # 3. Khusus beIN Sports: ekstrak tag region id, my, fr, au agar tidak tertimpa
     if "beinsport" in clean:
-        clean = clean.replace(".id", "id").replace(".my", "my").replace(".fr", "fr")
+        # Hapus domain generik di ujung jika ada (.com, .net)
+        clean = re.sub(r'\.(com|net)$', '', clean)
+        # Rapikan duplikasi region (Contoh: '.id.id' -> '.id')
+        clean = re.sub(r'([\._-](id|ind|my|mys|fr|fra|au|aus))\1+$', r'\1', clean)
+
+        region_tag = ""
+        m = re.search(r'[\._-]?(id|ind|my|mys|fr|fra|au|aus)$', clean)
+        if m:
+            raw_reg = m.group(1)
+            region_map = {
+                "id": "id", "ind": "id",
+                "my": "my", "mys": "my",
+                "fr": "fr", "fra": "fr",
+                "au": "au", "aus": "au"
+            }
+            region_tag = region_map.get(raw_reg, "")
+            clean = clean[:m.start()]
+
+        clean = re.sub(r'[^a-z0-9]+', '', clean)
+        return f"{clean}{region_tag}.SKUYY", region_tag.upper()
 
     # 4. Whitelist channel yang memang memiliki akhiran 'tv' pada nama aslinya
     special_channels = [
@@ -59,12 +79,12 @@ def clean_to_skuyy(original_id):
     ]
     is_special = any(sp in clean for sp in special_channels)
 
-    # 5. Hapus semua akhiran negara/domain/kualitas (.id, .my, .sg, .ind, .india, .in, .uk, .us, .fr, .nl, .com, _in, -uk, .4k, dll)
+    # 5. Hapus semua akhiran negara/domain/kualitas (.id, .my, .sg, .ind, .in, .uk, .us, .fr, .nl, dll)
     for _ in range(3):
         clean = re.sub(r'[\._-]([a-z]{2,6}|4k)$', '', clean)
 
-    # 6. Fix duplikasi kata 'id' atau 'tv' di ujung nama channel non-whitelist (Contoh: 'warnertvid' -> 'warnertv', 'hboid' -> 'hbo')
-    if not is_special and "beinsport" not in clean:
+    # 6. Fix duplikasi kata 'id' atau 'tv' di ujung nama channel non-whitelist
+    if not is_special:
         clean = re.sub(r'(id|tv)$', '', clean)
     else:
         clean = re.sub(r'tvid$', 'tv', clean)
@@ -72,7 +92,7 @@ def clean_to_skuyy(original_id):
     # 7. Bersihkan karakter non-alfanumerik & titik di tengah nama
     clean = re.sub(r'[^a-z0-9_]+', '', clean).strip('_')
 
-    return f"{clean}.SKUYY"
+    return f"{clean}.SKUYY", ""
 
 def fetch_xml_content(url):
     r = requests.get(url, headers=HEADERS, timeout=90)
@@ -83,7 +103,7 @@ def fetch_xml_content(url):
     return content
 
 # ==========================================================
-# 3. PROSES DATA EPG (TUNGGAL .SKUYY, TANPA DUPLIKAT)
+# 3. PROSES DATA EPG (TUNGGAL .SKUYY)
 # ==========================================================
 for source in config.get("sources", []):
     try:
@@ -113,10 +133,20 @@ for source in config.get("sources", []):
                     continue
 
                 custom_target = filter_map.get(raw_id_lower, "") if filter_map else ""
-                skuyy_id = custom_target if custom_target else clean_to_skuyy(raw_id)
+                parsed_id, region_tag = parse_skuyy_id(raw_id)
+                skuyy_id = custom_target if custom_target else parsed_id
 
                 if skuyy_id and skuyy_id not in processed_channels:
                     elem.set("id", skuyy_id)
+
+                    # Tambahkan tag [ID]/[MY]/[FR]/[AU] pada display-name khusus beIN Sports
+                    if region_tag:
+                        for disp in elem.findall("display-name"):
+                            if disp.text:
+                                d_text = disp.text.strip()
+                                if not re.search(rf'(\[|\(){region_tag}(\]|\))$', d_text, re.IGNORECASE):
+                                    disp.text = f"{d_text} [{region_tag}]"
+
                     root.append(elem)
                     processed_channels.add(skuyy_id)
 
@@ -132,7 +162,8 @@ for source in config.get("sources", []):
                     continue
 
                 custom_target = filter_map.get(raw_chan_lower, "") if filter_map else ""
-                skuyy_channel = custom_target if custom_target else clean_to_skuyy(raw_channel)
+                parsed_channel, _ = parse_skuyy_id(raw_channel)
+                skuyy_channel = custom_target if custom_target else parsed_channel
                 if not skuyy_channel:
                     continue
 
