@@ -73,7 +73,7 @@ def parse_skuyy_id(original_id):
         "daaitv", "gtv", "jtv", "jaktv", "mdtv", "mnctv",
         "rajawalitv", "tvri", "btv", "garudatv", "inewstv",
         "jawapostv", "kompastv", "metrotv", "sinpotv", "rtv", "8tv",
-        "mentaritv", "hgtv", "warnertv", "vtv"
+        "mentaritv", "hgtv", "warnertv", "vtv", "spotv"
     ]
     is_special = any(sp in clean for sp in special_channels)
 
